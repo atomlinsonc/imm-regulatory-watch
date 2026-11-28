@@ -1,14 +1,14 @@
 {
- "fetched": "2026-11-27 14:14",
+ "fetched": "2026-11-28 13:06",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": "11:00 AM",
-   "name": "ERCOT observed holiday as defined by Protocol Section 2",
-   "body": "ERCOT observed holiday as defined by Protocol Section 2",
-   "location": "",
-   "url": "https://www.ercot.com/calendar/11272026-ERCOT-observed-holiday-as",
+   "name": "Q&A Session for Submitting a Winter 2026-27 Declaration of Weather Preparedness",
+   "body": "Q&A Session for Submitting a Winter 2026-27 Declaration of Weather Preparedness",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/11302026-Q_A-Session-for-Submitting",
    "key": false
   },
   {
