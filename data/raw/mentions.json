@@ -1,7 +1,7 @@
 {
- "fetched": "2026-11-29 13:32",
- "since": "2026-08-31",
- "documents_scanned": 204,
+ "fetched": "2026-11-30 18:19",
+ "since": "2026-09-01",
+ "documents_scanned": 197,
  "mentions": [
   {
    "item": 164,
@@ -272,44 +272,6 @@
     {
      "page": 5,
      "text": "What is an appropriate budget for the LLDMS program? Voltus concurs with the comments submitted by Potomac Economics which stated that a fixed seasonal or annual budget does not fit the sporadic nature of extreme weather events."
-    }
-   ]
-  },
-  {
-   "item": 24,
-   "date": "2026-08-31",
-   "party": "ERCOT",
-   "type": "PRJ",
-   "description": "ERCOT REPORT ON ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=24",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 7,
-   "pages": 84,
-   "snippets": [
-    {
-     "page": 53,
-     "text": "28 potomac Economics."
-    },
-    {
-     "page": 54,
-     "text": "29 potomac Economics."
-    },
-    {
-     "page": 58,
-     "text": "ge HSL of gas-fired generators MW 46,458 46,176 45,754 MW of FFSS cleared MW 3,320 4,195 4,250 MW of gas-fired generators with FFSS cost allocation MW 43,138 41,981 41,504 Allocated FFSS costs $/MW-year 682 1,010 1,090 In terms of costs of providing FFSS, the Independent Market Monitor (IMM) for the ERCOT Region stated that the purpose of FFSS is to \"incentivize fuel storage inventories\" and that resources require FFSS payments to \"procure and maintain infrastructure to store large volumes of fuel oil\".33 The Team noticed that in 2023-24 and 2024-25, the total FFSS procurement cost (before subtracti"
-    },
-    {
-     "page": 58,
-     "text": "rs MW 46,458 46,176 45,754 MW of FFSS cleared MW 3,320 4,195 4,250 MW of gas-fired generators with FFSS cost allocation MW 43,138 41,981 41,504 Allocated FFSS costs $/MW-year 682 1,010 1,090 In terms of costs of providing FFSS, the Independent Market Monitor (IMM) for the ERCOT Region stated that the purpose of FFSS is to \"incentivize fuel storage inventories\" and that resources require FFSS payments to \"procure and maintain infrastructure to store large volumes of fuel oil\".33 The Team noticed that in 2023-24 and 2024-25, the total FFSS procurement cost (before subtracting cl"
-    },
-    {
-     "page": 58,
-     "text": "33 ERCOT IMM, \"2025 State of the Market Report forthe ERCOT Electricity Markets\"."
-    },
-    {
-     "page": 69,
-     "text": "The analysis does not assume a market monitoring or mitigation mechanism for bilateral QSE-to-QSE capacity trading prices as these are not tracked in ERCOT's systems."
     }
    ]
   },
