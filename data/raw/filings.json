@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30 18:18",
+ "fetched": "2026-12-02 03:21",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4114,6 +4114,14 @@
      "type": "PL",
      "description": "ORDER APPROVING APPOINTMENT OF ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC. CHIEF EXECUTIVE OFFICER AND COMPENSATION",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=316"
+    },
+    {
+     "item": 317,
+     "date": "2026-12-01",
+     "party": "ERCOT",
+     "type": "PL",
+     "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S REPORT ON THE 2026 “4CP” COINCIDENT PEAK LOAD IN THE ERCOT REGION",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=317"
     }
    ],
    "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS"
@@ -4697,6 +4705,14 @@
      "type": "PRJ",
      "description": "Staff Memo with Proposed Redline Rule Language",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=72"
+    },
+    {
+     "item": 73,
+     "date": "2026-12-01",
+     "party": "OPUC",
+     "type": "COM",
+     "description": "OPUC’S SUPPLEMENTAL COMMENTS ADDRESSING OTHER STAKEHOLDERS’ ANALYSES AND STAFF’S MEMORANDUM WITH PROPOSED REDLINE RULE LANGUAGE",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=73"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -8222,7 +8238,7 @@
      "item": 31,
      "date": "2026-08-21",
      "party": "WEST TEXAS SOLAR PROJECT II LLC",
-     "type": "MISC",
+     "type": "PL",
      "description": "WEST TEXAS SOLAR PROJECT II LLC PROTECTIVE ORDER CERTIFICATION",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59115&itemNumber=31"
     },
@@ -8230,7 +8246,7 @@
      "item": 32,
      "date": "2026-08-21",
      "party": "TEXAS NEW MEXICO POWER COMPANY",
-     "type": "MISC",
+     "type": "PL",
      "description": "TNMP’s Protective Order Certification re: No. 59115 - 8/21/2026",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59115&itemNumber=32"
     },
@@ -9664,6 +9680,22 @@
      "type": "PL",
      "description": "EX -PARTE MEMORANDUM",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=91"
+    },
+    {
+     "item": 92,
+     "date": "2026-12-01",
+     "party": "SYNERGEN GREEN ENERGY, INC.",
+     "type": "PL",
+     "description": "Synergen's Submission of Letters in Support of Request for Good Cause Exception Relating to Batch Zero Eligibility Deadlines",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=92"
+    },
+    {
+     "item": 93,
+     "date": "2026-12-01",
+     "party": "SOUTH TEXAS ELECTRIC COOPERATIVE, INC.",
+     "type": "LTRS",
+     "description": "Statement of Fact for Synergen Green Ammonia",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=93"
     }
    ],
    "style": "Review of ERCOT’s Interconnection Processes for Large Loads"
@@ -10454,6 +10486,22 @@
      "type": "PL",
      "description": "Joint Motion to Admit Evidence",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=93"
+    },
+    {
+     "item": 94,
+     "date": "2026-12-01",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "ORDER NO. 12- ADMITTING EVIDENCE",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=94"
+    },
+    {
+     "item": 95,
+     "date": "2026-12-01",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "PROPOSED ORDER WITH MEMORANDUM",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=95"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"
@@ -10793,7 +10841,7 @@
      "item": 2,
      "date": "2026-08-20",
      "party": "PUC MARKET ANALYSIS",
-     "type": "MISC",
+     "type": "PL",
      "description": "Staff memo asking for comments",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59550&itemNumber=2"
     },

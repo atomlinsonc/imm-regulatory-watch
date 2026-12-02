@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30 18:19",
+ "fetched": "2026-12-02 03:22",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1172,6 +1172,33 @@
      "name": "1356NPRR-02 Impact Analysis 112426",
      "url": "https://www.ercot.com/files/docs/2026/11/24/1356NPRR-02-Impact-Analysis-112426.docx",
      "posted": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "NPRR1357",
+   "url": "https://www.ercot.com/mktrules/issues/NPRR1357",
+   "title": "As-Built GREDP Language for IRRs",
+   "next_group": "PRS",
+   "next_step": "Language Consideration",
+   "status": "Pending",
+   "posted": "2026-12-01",
+   "sponsor": "ERCOT",
+   "urgent": "Pending",
+   "description": "This NPRR clarifies which five-minute clock intervals are eligible for GREDP scoring of IRRs and IRR Groups. Specifically, the NPRR revises paragraph (7) of Section 8.1.1.4.1 so that an interval is eligible for GREDP scoring of an IRR or IRR Group only when the Resource, or a member IRR, is receiving the flag described in paragraph (1)(d) of Section 6.5.7.4, Base Points, and the Base Point is two MW or more below the HSL used by SCED, whether or not a not-to-exceed instruction is in effect. The current language makes an interval eligible for GREDP scoring whenever an IRR receives a not-to-exceed instruction, regardless of the difference between Base Point and HSL. This NPRR removes the specific not-to-exceed condition and clarifies the language so that the two MW criteria apply to all curtailment intervals.",
+   "actions": [],
+   "document_count": 2,
+   "imm_documents": [],
+   "latest_documents": [
+    {
+     "name": "1357NPRR-01 As-Built GREDP Language for IRRs 120126",
+     "url": "https://www.ercot.com/files/docs/2026/12/01/1357NPRR-01-As-Built-GREDP-Language-for-IRRs-120126.docx",
+     "posted": "2026-12-01"
+    },
+    {
+     "name": "1357NPRR-02 Impact Analysis 120126",
+     "url": "https://www.ercot.com/files/docs/2026/12/01/1357NPRR-02-Impact-Analysis-120126.docx",
+     "posted": "2026-12-01"
     }
    ]
   },
