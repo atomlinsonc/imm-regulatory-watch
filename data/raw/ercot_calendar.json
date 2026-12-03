@@ -1,16 +1,7 @@
 {
- "fetched": "2026-12-02 03:22",
+ "fetched": "2026-12-03 07:46",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-02",
-   "time": "9:30 AM",
-   "name": "WMS Meeting",
-   "body": "Wholesale Market Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12022026-WMS-Meeting",
-   "key": true
-  },
   {
    "date": "2026-12-03",
    "time": "9:30 AM",
@@ -94,12 +85,12 @@
   },
   {
    "date": "2026-12-09",
-   "time": "9:30 AM",
-   "name": "PRS Meeting",
-   "body": "Protocol Revisions Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
-   "key": true
+   "time": "11:00 AM",
+   "name": "MWG Meeting",
+   "body": "Metering Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12092026-MWG-Meeting",
+   "key": false
   },
   {
    "date": "2026-12-09",
@@ -109,6 +100,15 @@
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/12092026-SSWG-Meeting-_-Webex",
    "key": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "9:30 AM",
+   "name": "PRS Meeting",
+   "body": "Protocol Revisions Subcommittee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
+   "key": true
   },
   {
    "date": "2026-12-10",
@@ -238,6 +238,15 @@
   },
   {
    "date": "2026-12-16",
+   "time": "2:00 PM",
+   "name": "Training for Large Load Portal - Webex Only",
+   "body": "Performance, Disturbance, Compliance Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load",
+   "key": false
+  },
+  {
+   "date": "2026-12-16",
    "time": "9:30 AM",
    "name": "CFSG Meeting - Webex Only",
    "body": "Credit Finance Sub Group",
@@ -280,15 +289,6 @@
    "location": "Public Utility Commission of Texas: William B. Travis Building (Austin, TX) and Webex",
    "url": "https://www.ercot.com/calendar/12172026-PUCT-Meeting",
    "key": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "9:30 AM",
-   "name": "SAWG Meeting - Webex Only",
-   "body": "Supply Analysis Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
-   "key": false
   },
   {
    "date": "2026-12-18",

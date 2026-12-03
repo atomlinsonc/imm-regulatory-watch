@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-02 03:23",
- "since": "2026-09-03",
- "documents_scanned": 201,
+ "fetched": "2026-12-03 07:47",
+ "since": "2026-09-04",
+ "documents_scanned": 200,
  "mentions": [
   {
    "item": 164,
@@ -140,32 +140,6 @@
     {
      "page": 5,
      "text": "55845, the following improvements to the AS Methodology are already underway for 2028: • ImprovedASDCs - Staff, ERCOT, and the IMM are working together to create a roadmap for ASDC improvements that can be implemented in concert with the 2028 AS Methodology to improve the valuation of reserves and reduce the need for out of market actions by operators."
-    }
-   ]
-  },
-  {
-   "item": 280,
-   "date": "2026-09-03",
-   "party": "MARKET ANALYSIS",
-   "type": "PL",
-   "description": "Staff Memo and Proposed Order regarding ERCOT Request for Good Cause Exception for 2026 Ancillary Services Methodology",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=280",
-   "control": "55999",
-   "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS",
-   "mention_count": 3,
-   "pages": 8,
-   "snippets": [
-    {
-     "page": 3,
-     "text": "(collectively, Cities); The Office of Public Utility Counsel, Texas Industrial Energy Consumers, Sierra Club - Lone Star Chapter, City of Dallas, and ERCOT Steel Mills (collectively, Joint Consumers); Texas Competitive Power Advocates (TCPA); Goff Policy; and Potomac Economics."
-    },
-    {
-     "page": 3,
-     "text": "Cites, Joint Consumers, Goff Policy and Potomac Economics recommended approving ERCOT' s request and retaining the currently posted 2026 Minimum Ancillary Service Requirements."
-    },
-    {
-     "page": 7,
-     "text": "By August 20,2026, seven sets of stakeholder comments had been filed, including by the Independent Market Monitor (IMM)."
     }
    ]
   },

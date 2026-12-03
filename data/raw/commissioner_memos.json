@@ -1,8 +1,38 @@
 {
- "fetched": "2026-12-02 03:21",
- "since": "2026-10-18",
- "dockets_checked": 20,
+ "fetched": "2026-12-03 07:46",
+ "since": "2026-10-19",
+ "dockets_checked": 24,
  "memos": [
+  {
+   "item": 195,
+   "date": "2026-12-02",
+   "party": "PUC OPDM",
+   "type": "PL",
+   "description": "CHAIRMAN THOMAS GLEESON AND COMMISSIONER COURTNEY HJALTMAN MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59076&itemNumber=195",
+   "control": "59076",
+   "style": "APPLICATION OF EL PASO ELECTRIC COMPANY TO AMEND ITS CERTIFICATE OF CONVENIENCE AND NECESSITY FOR A 366 MW NATURAL GAS GENERATION FACILITY"
+  },
+  {
+   "item": 13,
+   "date": "2026-12-02",
+   "party": "PUC OPDM",
+   "type": "PL",
+   "description": "COMMISSIONER HJALTMAN MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59639&itemNumber=13",
+   "control": "59639",
+   "style": "PETITION TO REVOKE RIO NOGALES PROJECT, LP'S POWER GENERATION COMPANY CERTIFICATE OF REGISTRATION"
+  },
+  {
+   "item": 28,
+   "date": "2026-12-02",
+   "party": "PUC OPDM",
+   "type": "PL",
+   "description": "CHAIRMAN THOMAS GLEESON MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59955&itemNumber=28",
+   "control": "59955",
+   "style": "COMPLAINT OF FORTERRA DEVELOPERS AND SATHISH BABU CHAKKA AGAINST PEDERNALES ELECTRIC COOPERATIVE, INC."
+  },
   {
    "item": 87,
    "date": "2026-12-01",

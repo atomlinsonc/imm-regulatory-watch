@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02 03:21",
+ "fetched": "2026-12-03 07:45",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4713,6 +4713,14 @@
      "type": "COM",
      "description": "OPUC’S SUPPLEMENTAL COMMENTS ADDRESSING OTHER STAKEHOLDERS’ ANALYSES AND STAFF’S MEMORANDUM WITH PROPOSED REDLINE RULE LANGUAGE",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=73"
+    },
+    {
+     "item": 74,
+     "date": "2026-12-02",
+     "party": "TEXAS ENERGY BUYERS ALLIANCE",
+     "type": "COM",
+     "description": "TEBA Reply Comments to OPUC's Supplemental Comments",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=74"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -9696,6 +9704,14 @@
      "type": "LTRS",
      "description": "Statement of Fact for Synergen Green Ammonia",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=93"
+    },
+    {
+     "item": 94,
+     "date": "2026-12-02",
+     "party": "South Texas Electric Cooperative, Inc.",
+     "type": "PL",
+     "description": "STEC's Request to Strike and Remove Item No. 93",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=94"
     }
    ],
    "style": "Review of ERCOT’s Interconnection Processes for Large Loads"
@@ -10502,6 +10518,14 @@
      "type": "PL",
      "description": "PROPOSED ORDER WITH MEMORANDUM",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=95"
+    },
+    {
+     "item": 96,
+     "date": "2026-12-02",
+     "party": "JOANNA FRIEBELE",
+     "type": "COM",
+     "description": "FOLLOW-UP REQUEST TO PLACE DOCUMENT IN THE RECORD FOR JOANNA FRIEBELE’S REPLY MOTION TO CHAIRMAN GLEESON’S DECISION ON MOTION TO RECUSE (ITEM 5870) AND RENEWED REQUEST FOR DISCLOSURE ON THE RECORD",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=96"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"

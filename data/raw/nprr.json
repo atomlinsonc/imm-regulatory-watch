@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02 03:22",
+ "fetched": "2026-12-03 07:46",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1003,9 +1003,14 @@
      "next": "Impact Analysis Consideration"
     }
    ],
-   "document_count": 8,
+   "document_count": 9,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1351NPRR-09 ERCOT Comments 120226",
+     "url": "https://www.ercot.com/files/docs/2026/12/02/1351NPRR-09-ERCOT-Comments-120226.docx",
+     "posted": "2026-12-02"
+    },
     {
      "name": "1351NPRR-08 Vistra Comments 112026",
      "url": "https://www.ercot.com/files/docs/2026/11/20/1351NPRR-08-Vistra-Comments-112026.docx",
@@ -1020,11 +1025,6 @@
      "name": "1351NPRR-07 PRS Report 111126",
      "url": "https://www.ercot.com/files/docs/2026/11/16/1351NPRR-07-PRS-Report-111126.docx",
      "posted": "2026-11-16"
-    },
-    {
-     "name": "1351NPRR-05 ERCOT Comments 110426",
-     "url": "https://www.ercot.com/files/docs/2026/11/04/1351NPRR-05-ERCOT-Comments-110426.docx",
-     "posted": "2026-11-04"
     }
    ]
   },
