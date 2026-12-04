@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-03 07:47",
- "since": "2026-09-04",
- "documents_scanned": 200,
+ "fetched": "2026-12-04 13:53",
+ "since": "2026-09-05",
+ "documents_scanned": 175,
  "mentions": [
   {
    "item": 164,
@@ -188,64 +188,6 @@
     {
      "page": 64,
      "text": "The IMM identified two concerns with the original construction."
-    }
-   ]
-  },
-  {
-   "item": 40,
-   "date": "2026-09-04",
-   "party": "GOOGLE LLC",
-   "type": "COM",
-   "description": "GOOGLE COMMENTS FOR THE 58482 PROPOSAL FOR PUBLICATION",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58482&itemNumber=40",
-   "control": "58482",
-   "style": "Large Load Demand Management Service",
-   "mention_count": 1,
-   "pages": 9,
-   "snippets": [
-    {
-     "page": 4,
-     "text": "Google additionally supports a review of each auction by the IMM to ensure there is appropriate competition."
-    }
-   ]
-  },
-  {
-   "item": 53,
-   "date": "2026-09-04",
-   "party": "ONCOR ELECTRIC DELIVERY COMPANY LLC",
-   "type": "COM",
-   "description": "ONCOR ELECTRIC DELIVERY COMPANY'S COMMENTS ON THE PROPOSAL FOR PUBLICATION OF NEW 16 TAC § 25.521",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58482&itemNumber=53",
-   "control": "58482",
-   "style": "Large Load Demand Management Service",
-   "mention_count": 2,
-   "pages": 17,
-   "snippets": [
-    {
-     "page": 6,
-     "text": "ommission authority to draft a broader rule to address circumstances that are unrelated to an extreme weather event, including an anticipated EEA event, transmission emergency, or other emergency condition that may not be associated with extreme weather.\" The Independent Market Monitor likewise recommended in its comments in this docket that the service be available during any event presenting a material risk of firm load shed, regardless of whether the event is weather-driven."
-    },
-    {
-     "page": 6,
-     "text": "4 IMM Comments on the Large Load Demand Management Service 58482 at 1 (Apr."
-    }
-   ]
-  },
-  {
-   "item": 61,
-   "date": "2026-09-04",
-   "party": "Voltus Inc",
-   "type": "COM",
-   "description": "Voltus Comments 58482 Round 2",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58482&itemNumber=61",
-   "control": "58482",
-   "style": "Large Load Demand Management Service",
-   "mention_count": 1,
-   "pages": 7,
-   "snippets": [
-    {
-     "page": 5,
-     "text": "What is an appropriate budget for the LLDMS program? Voltus concurs with the comments submitted by Potomac Economics which stated that a fixed seasonal or annual budget does not fit the sporadic nature of extreme weather events."
     }
    ]
   },

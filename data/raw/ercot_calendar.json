@@ -1,25 +1,7 @@
 {
- "fetched": "2026-12-03 07:46",
+ "fetched": "2026-12-04 13:53",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": "9:30 AM",
-   "name": "PUCT Meeting",
-   "body": "The Public Utility Commission of Texas",
-   "location": "Public Utility Commission of Texas: William B. Travis Building (Austin, TX) and Webex",
-   "url": "https://www.ercot.com/calendar/12032026-PUCT-Meeting",
-   "key": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "9:30 AM",
-   "name": "ROS Meeting",
-   "body": "Reliability and Operations Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12032026-ROS-Meeting",
-   "key": true
-  },
   {
    "date": "2026-12-04",
    "time": "9:00 AM",
@@ -95,20 +77,20 @@
   {
    "date": "2026-12-09",
    "time": "9:30 AM",
-   "name": "SSWG Meeting - Webex Only",
-   "body": "Steady State Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12092026-SSWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "9:30 AM",
    "name": "PRS Meeting",
    "body": "Protocol Revisions Subcommittee",
    "location": "ERCOT Austin and Webex",
    "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
    "key": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "9:30 AM",
+   "name": "SSWG Meeting - Webex Only",
+   "body": "Steady State Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12092026-SSWG-Meeting-_-Webex",
+   "key": false
   },
   {
    "date": "2026-12-10",
@@ -302,10 +284,10 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "LLWG Meeting - Webex Only",
-   "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
+   "name": "SAWG Meeting - Webex Only",
+   "body": "Supply Analysis Working Group",
+   "location": "(CANCELLED)",
+   "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
    "key": false
   }
  ]
