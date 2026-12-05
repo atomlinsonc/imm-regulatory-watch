@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04 13:51",
+ "fetched": "2026-12-05 13:28",
  "projects": {
   "34677": {
    "control": "34677",
@@ -6330,7 +6330,7 @@
      "item": 59,
      "date": "2026-09-04",
      "party": "TEXAS NEW MEXICO POWER COMPANY",
-     "type": "MISC",
+     "type": "PRJ",
      "description": "TNMP'S COMMENTS ON PROPOSAL FOR PUBLICATION OF NEW §25.521",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58482&itemNumber=59"
     },
@@ -7544,7 +7544,7 @@
      "item": 25,
      "date": "2026-09-08",
      "party": "MARKET ANALYSIS",
-     "type": "MISC",
+     "type": "PL",
      "description": "Public Workshop Agenda and Questions. ERCOT Ancillary and Reliability Services Cost Allocation Study Pursuant to PURA §39.1593.",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=25"
     },
@@ -8422,7 +8422,7 @@
      "item": 52,
      "date": "2026-09-01",
      "party": "WEST TEXAS SOLAR PROJECT II LLC",
-     "type": "MISC",
+     "type": "PRJ",
      "description": "PROTECTIVE ORDER CERTIFICATIONS FOR WEST TEXAS SOLAR PROJECT II LLC",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59115&itemNumber=52"
     },
@@ -8446,7 +8446,7 @@
      "item": 55,
      "date": "2026-09-04",
      "party": "WEST TEXAS SOLAR PROJECT II LLC AND SILVER BASIN DIGITAL INFRASTRUCTURE LLC",
-     "type": "MISC",
+     "type": "PL",
      "description": "WEST TEXAS SOLAR PROJECT II LLC AND SILVER BASIN DIGITAL INFRASTRUCTURE LLC’S NOTICE OF HEARING",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59115&itemNumber=55"
     },
@@ -8534,7 +8534,7 @@
      "item": 66,
      "date": "2026-09-10",
      "party": "PUC MARKET ANALYSIS",
-     "type": "MISC",
+     "type": "PL",
      "description": "Commission Staff's Objections to Exhibits",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59115&itemNumber=66"
     },
@@ -9728,6 +9728,38 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=95"
+    },
+    {
+     "item": 96,
+     "date": "2026-12-04",
+     "party": "SYNERGEN GREEN ENERGY, INC.",
+     "type": "PL",
+     "description": "Synergen Green Energy, Inc.'s Response to South Texas Electric Cooperative, Inc.’s Request to Strike and Remove Item No. 93",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=96"
+    },
+    {
+     "item": 97,
+     "date": "2026-12-04",
+     "party": "SYNERGEN GREEN ENERGY, INC.",
+     "type": "PL",
+     "description": "Synergen Green Energy, Inc.’s Response to South Texas Electric Cooperative, Inc.’s Request to Strike and Remove Item No. 93",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=97"
+    },
+    {
+     "item": 98,
+     "date": "2026-12-04",
+     "party": "SYNERGEN GREEN ENERGY, INC.",
+     "type": "LTRS",
+     "description": "Voidance Request Letter",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=98"
+    },
+    {
+     "item": 99,
+     "date": "2026-12-04",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=99"
     }
    ],
    "style": "Review of ERCOT’s Interconnection Processes for Large Loads"
@@ -10558,6 +10590,14 @@
      "type": "PL",
      "description": "ONCOR ELECTRIC DELIVERY COMPANY LLC’S EXCEPTIONS TO THE PROPOSED ORDER",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=98"
+    },
+    {
+     "item": 99,
+     "date": "2026-12-04",
+     "party": "COMANCHE PEAK POWER COMPANY LLC",
+     "type": "PL",
+     "description": "Applicants' Corrections to the Proposed Order",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=99"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"
