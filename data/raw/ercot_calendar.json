@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05 13:29",
+ "fetched": "2026-12-06 13:29",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -113,20 +113,20 @@
   {
    "date": "2026-12-11",
    "time": "9:30 AM",
-   "name": "WMWG Meeting",
-   "body": "Wholesale Market Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12112026-WMWG-Meeting",
-   "key": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "9:30 AM",
    "name": "BSWG Meeting",
    "body": "Black Start Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/12112026-BSWG-Meeting",
    "key": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "9:30 AM",
+   "name": "WMWG Meeting",
+   "body": "Wholesale Market Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12112026-WMWG-Meeting",
+   "key": true
   },
   {
    "date": "2026-12-14",
@@ -275,10 +275,10 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "LLWG Meeting - Webex Only",
-   "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
+   "name": "SAWG Meeting - Webex Only",
+   "body": "Supply Analysis Working Group",
+   "location": "(CANCELLED)",
+   "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
    "key": false
   }
  ]

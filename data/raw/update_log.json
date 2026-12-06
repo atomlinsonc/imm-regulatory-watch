@@ -469,5 +469,13 @@
   ],
   "sources_ok": 7,
   "sources": 7
+ },
+ {
+  "at": "2026-12-06 13:29",
+  "changes": [
+   "No longer pending at ERCOT: NPRR1214, NPRR1286, NPRR1292, NPRR1301, NPRR1319, NPRR1320, NPRR1326, NPRR1328…"
+  ],
+  "sources_ok": 7,
+  "sources": 7
  }
 ]
