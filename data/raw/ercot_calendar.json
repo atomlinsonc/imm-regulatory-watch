@@ -1,52 +1,7 @@
 {
- "fetched": "2026-12-07 18:45",
+ "fetched": "2026-12-08 16:36",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-07",
-   "time": "12:00 PM",
-   "name": "Finance & Audit Commitee Meeting",
-   "body": "Finance and Audit Committee",
-   "location": "ERCOT Austin",
-   "url": "https://www.ercot.com/calendar/12072026-Finance-_-Audit-Commitee",
-   "key": false
-  },
-  {
-   "date": "2026-12-07",
-   "time": "2:30 PM",
-   "name": "Board of Directors Meeting",
-   "body": "Board of Directors",
-   "location": "ERCOT Austin",
-   "url": "https://www.ercot.com/calendar/12072026-Board-of-Directors-Meeting",
-   "key": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "4:30 PM",
-   "name": "Annual Meeting of ERCOT Members",
-   "body": "Board of Directors",
-   "location": "JW Marriott Austin",
-   "url": "https://www.ercot.com/calendar/12072026-Annual-Meeting-of-ERCOT",
-   "key": false
-  },
-  {
-   "date": "2026-12-07",
-   "time": "8:30 AM",
-   "name": "Technology & Security Committee Meeting",
-   "body": "Technology and Security Committee",
-   "location": "ERCOT Austin",
-   "url": "https://www.ercot.com/calendar/12072026-Technology-_-Security-Committee",
-   "key": false
-  },
-  {
-   "date": "2026-12-07",
-   "time": "9:30 AM",
-   "name": "HR & Governance Committee Meeting",
-   "body": "HR and Governance Committee",
-   "location": "ERCOT Austin",
-   "url": "https://www.ercot.com/calendar/12072026-HR-_-Governance-Committee",
-   "key": false
-  },
   {
    "date": "2026-12-08",
    "time": "10:00 AM",
@@ -275,19 +230,19 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "LLWG Meeting - Webex Only",
-   "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
+   "name": "SAWG Meeting - Webex Only",
+   "body": "Supply Analysis Working Group",
+   "location": "(CANCELLED)",
+   "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
    "key": false
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
    "time": "9:30 AM",
-   "name": "SAWG Meeting - Webex Only",
+   "name": "ERCOT observed holiday as defined by Protocol Section 2",
    "body": "Supply Analysis Working Group",
-   "location": "(CANCELLED) Thursday, Dec 24, 2026",
-   "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
+   "location": "",
+   "url": "https://www.ercot.com/calendar/12242026-ERCOT-observed-holiday-as",
    "key": false
   },
   {
@@ -298,6 +253,15 @@
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01062027-SSWG-Meeting-_-Webex",
    "key": false
+  },
+  {
+   "date": "2027-01-07",
+   "time": "9:30 AM",
+   "name": "ROS Meeting",
+   "body": "Reliability and Operations Subcommittee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/01072027-ROS-Meeting",
+   "key": true
   }
  ]
 }

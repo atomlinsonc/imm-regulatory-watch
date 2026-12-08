@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07 18:45",
+ "fetched": "2026-12-08 16:36",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -373,14 +373,20 @@
    "id": "NPRR1317",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1317",
    "title": "Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
-   "next_group": "BOARD",
-   "next_step": "Board for consideration",
+   "next_group": "PUCT",
+   "next_step": "PUCT for consideration",
    "status": "Pending",
    "posted": "2025-12-19",
    "sponsor": "ERCOT",
    "urgent": "No",
    "description": "This NPRR clarifies the term “Distributed Generator” (DG) and, introduces the categories of “Distributed Generator,” which include: Unregistered Distributed Generator; Distribution Generation Resource; Settlement Only Distribution Energy Storage System; Settlement Only Distribution Generator; and Non-Settled Distribution Generator. This NPRR also clarifies the Resource Registration process for Resource Entities. Additionally, this NPRR updates DG interconnection, registration, and reporting requirements to ensure consistency throughout the ERCOT System as it relates to DG.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "PUCT for consideration"
+    },
     {
      "date": "2026-11-18",
      "body": "TAC",
@@ -412,9 +418,14 @@
      "next": "PRS for consideration"
     }
    ],
-   "document_count": 27,
+   "document_count": 28,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1317NPRR-28 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/08/1317NPRR-28-Board-Report-120726.docx",
+     "posted": "2026-12-08"
+    },
     {
      "name": "1317NPRR-26 TAC Ballot 111826",
      "url": "https://www.ercot.com/files/docs/2026/11/18/1317NPRR-26-TAC-Ballot-111826.xls",
@@ -429,11 +440,6 @@
      "name": "1317NPRR-25 ERCOT Comments 110526",
      "url": "https://www.ercot.com/files/docs/2026/11/05/1317NPRR-25-ERCOT-Comments-110526.docx",
      "posted": "2026-11-05"
-    },
-    {
-     "name": "1317NPRR-23 TAC Ballot 102826",
-     "url": "https://www.ercot.com/files/docs/2026/10/29/1317NPRR-23-TAC-Ballot-102826.xls",
-     "posted": "2026-10-29"
     }
    ]
   },

@@ -1,44 +1,44 @@
 {
  "puct_meetings": {
-  "last_attempt": "2026-12-07 18:43",
+  "last_attempt": "2026-12-08 16:35",
   "ok": true,
   "detail": "51 meetings listed, 5 agendas read",
-  "last_ok": "2026-12-07 18:43"
+  "last_ok": "2026-12-08 16:35"
  },
  "puct_filings": {
-  "last_attempt": "2026-12-07 18:44",
+  "last_attempt": "2026-12-08 16:35",
   "ok": true,
   "detail": "19 projects read",
-  "last_ok": "2026-12-07 18:44"
+  "last_ok": "2026-12-08 16:35"
  },
  "puct_memos": {
-  "last_attempt": "2026-12-07 18:44",
+  "last_attempt": "2026-12-08 16:36",
   "ok": true,
   "detail": "18 memos found",
-  "last_ok": "2026-12-07 18:44"
+  "last_ok": "2026-12-08 16:36"
  },
  "ercot_nprr": {
-  "last_attempt": "2026-12-07 18:45",
+  "last_attempt": "2026-12-08 16:36",
   "ok": true,
   "detail": "25 pending revision requests read",
-  "last_ok": "2026-12-07 18:45"
+  "last_ok": "2026-12-08 16:36"
  },
  "ercot_calendar": {
-  "last_attempt": "2026-12-07 18:45",
+  "last_attempt": "2026-12-08 16:36",
   "ok": true,
-  "detail": "33 upcoming events",
-  "last_ok": "2026-12-07 18:45"
+  "detail": "29 upcoming events",
+  "last_ok": "2026-12-08 16:36"
  },
  "tlo": {
-  "last_attempt": "2026-12-07 18:45",
+  "last_attempt": "2026-12-08 16:37",
   "ok": true,
   "detail": "0 hearings posted, 2 of 2 bill histories read",
-  "last_ok": "2026-12-07 18:45"
+  "last_ok": "2026-12-08 16:37"
  },
  "documents": {
-  "last_attempt": "2026-12-07 18:45",
+  "last_attempt": "2026-12-08 16:37",
   "ok": true,
-  "detail": "179 filings read, 23 refer to the IMM",
-  "last_ok": "2026-12-07 18:45"
+  "detail": "174 filings read, 23 refer to the IMM",
+  "last_ok": "2026-12-08 16:37"
  }
 }
