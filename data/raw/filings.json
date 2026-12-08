@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06 13:28",
+ "fetched": "2026-12-07 18:44",
  "projects": {
   "34677": {
    "control": "34677",
@@ -10598,6 +10598,14 @@
      "type": "PL",
      "description": "Applicants' Corrections to the Proposed Order",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=99"
+    },
+    {
+     "item": 100,
+     "date": "2026-12-07",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "REVISED PROPOSED ORDER WITH MEMORANDUM",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=100"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"

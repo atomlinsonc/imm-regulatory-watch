@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06 13:29",
+ "fetched": "2026-12-07 18:45",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -68,20 +68,20 @@
   {
    "date": "2026-12-09",
    "time": "9:30 AM",
-   "name": "PRS Meeting",
-   "body": "Protocol Revisions Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
-   "key": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "9:30 AM",
    "name": "SSWG Meeting - Webex Only",
    "body": "Steady State Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/12092026-SSWG-Meeting-_-Webex",
    "key": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "9:30 AM",
+   "name": "PRS Meeting",
+   "body": "Protocol Revisions Subcommittee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
+   "key": true
   },
   {
    "date": "2026-12-10",
@@ -167,10 +167,10 @@
   {
    "date": "2026-12-14",
    "time": "9:30 AM",
-   "name": "TXSETLP Meeting",
+   "name": "TX SET/LP Meeting - Webex Only",
    "body": "Texas Standard Electronic Transactions/Load Profiling Working Group",
    "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12142026-TXSETLP-Meeting",
+   "url": "https://www.ercot.com/calendar/12142026-TX-SET_LP-Meeting-_",
    "key": false
   },
   {
@@ -275,10 +275,28 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
+   "name": "LLWG Meeting - Webex Only",
+   "body": "IBRWG Inverter-Based Resource Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "9:30 AM",
    "name": "SAWG Meeting - Webex Only",
    "body": "Supply Analysis Working Group",
-   "location": "(CANCELLED)",
+   "location": "(CANCELLED) Thursday, Dec 24, 2026",
    "url": "https://www.ercot.com/calendar/12182026-SAWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-06",
+   "time": "9:30 AM",
+   "name": "SSWG Meeting - Webex Only",
+   "body": "Steady State Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01062027-SSWG-Meeting-_-Webex",
    "key": false
   }
  ]
