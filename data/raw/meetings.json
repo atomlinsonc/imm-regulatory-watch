@@ -1,7 +1,396 @@
 {
- "fetched": "2026-12-08 16:35",
+ "fetched": "2026-12-09 19:41",
  "source": "https://www.puc.texas.gov/agency/calendar/openmeetings/",
  "meetings": [
+  {
+   "date": "2026-12-17",
+   "agenda_url": "https://ftp.puc.texas.gov/public/puct-info/agency/om/121726Final.pdf",
+   "video_url": "https://www.adminmonitor.com/tx/puct/open_meeting/20261217/",
+   "consent": [],
+   "not_taken_up": [],
+   "items": [
+    {
+     "num": 1,
+     "section": "Public Comment",
+     "subsection": "",
+     "kind": "",
+     "control": "",
+     "title": "The Commission will receive comments from the public on any matters within the jurisdiction of the Public Utility Commission of Texas in accordance with Utilities Code Section 12.202, except for pending items related to contested cases, which are subject t o the ex parte prohibition found in Texas Government Code Section 2001.061. In the interest of time, speakers will be limited to three minutes each",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 2,
+     "section": "Contested Case Items",
+     "subsection": "Water",
+     "kind": "Docket",
+     "control": "58124",
+     "title": "Application of Aqua Texas, Inc. for the Authority to Change Rates",
+     "requested_action": "Final Order",
+     "staff": ""
+    },
+    {
+     "num": 3,
+     "section": "Contested Case Items",
+     "subsection": "Water",
+     "kind": "Docket",
+     "control": "58935",
+     "title": "Application of Town of Westlake to Amend Its Certificate s of Convenience and Necessity in Denton and Tarrant Counties",
+     "requested_action": "Preliminary Order",
+     "staff": ""
+    },
+    {
+     "num": 4,
+     "section": "Contested Case Items",
+     "subsection": "Water",
+     "kind": "Docket",
+     "control": "59744",
+     "title": "Complaint of a customer against North Bosque Water Supply Corporation",
+     "requested_action": "Preliminary Order",
+     "staff": ""
+    },
+    {
+     "num": 5,
+     "section": "Contested Case Items",
+     "subsection": "Water",
+     "kind": "Docket",
+     "control": "60335",
+     "title": "Application of Cadillac Water Corporation for Authority to Change Rates",
+     "requested_action": "Preliminary Order",
+     "staff": ""
+    },
+    {
+     "num": 6,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "59708",
+     "title": "Application of CenterPoint Energy Houston Electric, LLC to Amend a Certificate of Convenience and Necessity for a Service Area Exception in Limestone , Freestone, and Leon Counties",
+     "requested_action": "Final Order",
+     "staff": ""
+    },
+    {
+     "num": 7,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "59710",
+     "title": "Application of Entergy Texas, Inc. to Adjust Its Energy Efficiency Cost Recovery Factor",
+     "requested_action": "Final Order",
+     "staff": ""
+    },
+    {
+     "num": 8,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "59943",
+     "title": "Joint Application of Willow Springs Wind Farm, LLC and Haskell DC Owner LLC for Approval of a Net Metering Arrangement",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 9,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "60292",
+     "title": "Application of Entergy Texas, Inc. to Amend Its Distribution Cost Recovery Factor",
+     "requested_action": "Final Order",
+     "staff": ""
+    },
+    {
+     "num": 10,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "60332",
+     "title": "Application of Southwestern Public Service Company for Approval of Large Load Customer Tariff Provisions",
+     "requested_action": "Preliminary Order",
+     "staff": ""
+    },
+    {
+     "num": 11,
+     "section": "Contested Case Items",
+     "subsection": "Electric",
+     "kind": "Docket",
+     "control": "60363",
+     "title": "Application of El Paso Electric Company for Authority to Reconcile Fuel Costs",
+     "requested_action": "Preliminary Order",
+     "staff": ""
+    },
+    {
+     "num": 12,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Water",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action regarding implementation of state legislation affecting water and sewer companies, current and projected rulemakings and other projects, comments to other state agencies, and Commission priorities",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 13,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Water",
+     "kind": "Project",
+     "control": "60205",
+     "title": "Revisions to the Water and Sewer Class A Rate Filing Package Instructions",
+     "requested_action": "Proposal for Publication",
+     "staff": "Mackenzie Arthur"
+    },
+    {
+     "num": 14,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Communications",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action regarding implementation of state and federal legislation affecting telecommunications markets, current and projected rulemakings and other projects, comments to other state and federal agencies, and Commission priorities",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 15,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "55999",
+     "title": "Reports of the Electric Reliability Council of Texas",
+     "requested_action": "Discussion and possible action, including discussion and possible action on ERCOT request for a good cause exception",
+     "staff": "Harika Basaran"
+    },
+    {
+     "num": 16,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "54445",
+     "title": "Review of Protocols Adopted by the Independent Organization",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 17,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "38533",
+     "title": "PUC Review of ERCOT Budget",
+     "requested_action": "Discussion and possible action including review of the fourth quarter performance measures report",
+     "staff": "Harika Basaran"
+    },
+    {
+     "num": 18,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "52691",
+     "title": "Project for ERCOT Weather Study to Implement Reliability Standards Under PURA 35.0021 and 38.075",
+     "requested_action": "Discussion and possible action",
+     "staff": "Kanayo Anagbogu"
+    },
+    {
+     "num": 19,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "58000",
+     "title": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region",
+     "requested_action": "Recommended Adoption Order",
+     "staff": "Jessie Horn"
+    },
+    {
+     "num": 20,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "59142",
+     "title": "Review of ERCOT's Interconnection Process for Large Loads",
+     "requested_action": "Discussion and possible action",
+     "staff": "Barksdale English and Harika Basaran"
+    },
+    {
+     "num": 21,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "57535",
+     "title": "CY 2025 Five-Year Reports for Line Inspection and Safety Under 16 TAC § 25.97(e)",
+     "requested_action": "Discussion and possible action",
+     "staff": "John Lajzer and Ty Harris"
+    },
+    {
+     "num": 22,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "59177",
+     "title": "CY 2025 Annual Power Line Inspection & Safety Report Under 16 TAC § 25.97(f)",
+     "requested_action": "Discussion and possible action",
+     "staff": "John Lajzer and Ty Harris"
+    },
+    {
+     "num": 23,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "54233",
+     "title": "Technical Requirements and Interconnection Processes for Distributed Energy Resources (DERS)",
+     "requested_action": "Proposal for Publication",
+     "staff": "Mackenzie Arthur"
+    },
+    {
+     "num": 24,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "59550",
+     "title": "Quinquennial Review of System-Wide Offer Cap Under 16 TAC 25.509(d)",
+     "requested_action": "Discussion and possible action",
+     "staff": "Werner Roth and Tyler Nicholson"
+    },
+    {
+     "num": 25,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "37344",
+     "title": "Information Related to the Entergy Regional State Committee",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 26,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "41211",
+     "title": "Information Related to the Organization of MISO States",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 27,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "41210",
+     "title": "Information Related to the Southwest Power Pool Regional State Committee",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 28,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "Project",
+     "control": "51879",
+     "title": "Information Related to the Western Energy Imbalance Market",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 29,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action on electric reliability; electric market development; power-to-choose website; ERCOT oversight; transmission planning, construction, and cost recovery; and electric reliability standards and organizations arising under federal law",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 30,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Electric",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action regarding implementation of state and federal legislation affecting electricity markets including current and projected rulemakings and other projects, comments to other state and federal agencies and Commission priorities",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 31,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "Project",
+     "control": "52761",
+     "title": "Statements Regarding Internal Management of the Public Utility Commission",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 32,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "Project",
+     "control": "59212",
+     "title": "CY 2026 Rulemaking Calendar",
+     "requested_action": "Discussion and possible action",
+     "staff": ""
+    },
+    {
+     "num": 33,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "Project",
+     "control": "58847",
+     "title": "Agency Reports to the 90th Texas Legislature",
+     "requested_action": "Discussion and possible action",
+     "staff": "Logan Harrison"
+    },
+    {
+     "num": 34,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "Project",
+     "control": "59281",
+     "title": "Data Collection to Study the Water Use of Data Centers and Virtual Currency Mining Facilities (General Appropriations Act of the 89th Legislative Session at Vlll-57 (“Rider 6”)",
+     "requested_action": "Discussion and possible action",
+     "staff": "Rama Singh Rastogi and Chris Brown"
+    },
+    {
+     "num": 35,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action regarding agency review by Sunset Advisory Commission, operating budget, strategic plan, appropriations request, project assignments, correspondence, staff reports, agency administrative issues, agency organization, fiscal matters and personnel policy",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 36,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action regarding customer service issues, including but not limited to correspondence and complaint issues",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 37,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "General",
+     "kind": "",
+     "control": "",
+     "title": "Discussion and possible action on infrastructure reliability, emergency man agement, and homeland security",
+     "requested_action": "",
+     "staff": ""
+    },
+    {
+     "num": 38,
+     "section": "Rules, Projects, And Miscellaneous Items",
+     "subsection": "Closed Session",
+     "kind": "",
+     "control": "",
+     "title": "Adjournment for closed session",
+     "requested_action": "",
+     "staff": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "agenda_url": "https://ftp.puc.texas.gov/public/puct-info/agency/om/121126Final.pdf",
@@ -1393,392 +1782,7 @@
   {
    "date": "2026-10-15",
    "agenda_url": "https://ftp.puc.texas.gov/public/puct-info/agency/om/101526Final.pdf",
-   "video_url": "https://www.adminmonitor.com/tx/puct/open_meeting/20261015/",
-   "consent": [
-    3,
-    5,
-    6,
-    8,
-    14,
-    15,
-    16
-   ],
-   "not_taken_up": [
-    13,
-    17
-   ],
-   "items": [
-    {
-     "num": 1,
-     "section": "Public Comment",
-     "subsection": "",
-     "kind": "",
-     "control": "",
-     "title": "The Commission will receive comments from the public on any matters within the jurisdiction of the Public Utility Commission of Texas in accordance with Utilities Code Section 12.202, except for pending items related to contested cases, which are subject t o the ex parte prohibition found in Texas Government Code Section 2001.061. In the interest of time, speakers will be limited to three minutes each",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 2,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "54462",
-     "title": "Application of Orange County Water Control & Improvement District No. l and Water Necessities, Inc. for Sale, Transfer, or Merger of Facilities and Certificate Rights in Orange County",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 3,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "55311",
-     "title": "Compliance Filing for Docket No. 54864 (Application of Christopher Martin for Temporary Rates for South Midland County Water Systems, A Nonfunctioning Utility)",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 4,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "56958",
-     "title": "Application of CSWR-Texas Utility Operating Company, LLC and Northside Subdivision Water Plant and Distribution Corp. for Sale, Transfer, or Merger of Facilities and Certificate Rights in Erath County",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 5,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "59094",
-     "title": "Complaint of a customer against Quadvest L.P",
-     "requested_action": "Preliminary Order",
-     "staff": ""
-    },
-    {
-     "num": 6,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "59357",
-     "title": "Joint Application of TWSC, Inc., BVRT, LP, and BVRT Utility Holding Company LLC for Regulatory Approvals of Transactions Pursuant to Texas Water Code §§ 13.301 and 13.302",
-     "requested_action": "Preliminary Order",
-     "staff": ""
-    },
-    {
-     "num": 7,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "59707",
-     "title": "Petition of Momentum Generation Park LLC Appealing Rates Charged by Northwest Harris County Municipal Utility District No. 49 in Harris County",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 8,
-     "section": "Contested Case Items",
-     "subsection": "Water",
-     "kind": "Docket",
-     "control": "59900",
-     "title": "A customer’s appeal of the Cost of Obtaining Service from Pickton Water Supply Corporation",
-     "requested_action": "Preliminary Order",
-     "staff": ""
-    },
-    {
-     "num": 9,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59029",
-     "title": "Application of Oncor Electric Delivery Company LLC to Amend Its Certificate of Convenience and Necessity for the Longshore Switch-Drill Hole Switch 765-kV Transmission Line Project in Andrews, Culberson, Ect or, Glasscock, Howard, Loving, Martin, Midland, Reeves, and Winkler Counties",
-     "requested_action": "Extension of Time to Act on Motion(s) for Rehearing",
-     "staff": ""
-    },
-    {
-     "num": 10,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59115",
-     "title": "Joint Application for West Texas Solar Project II LLC and Silver Basin Digital Infrastructure LLC for Approval of a Net Metering Arrangement",
-     "requested_action": "Discussion and possible action, including Final Order",
-     "staff": ""
-    },
-    {
-     "num": 11,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59245",
-     "title": "Application of Lone Star Transmission, LLC for Authority to Change Rates",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 12,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59315",
-     "title": "Application of Oncor Electric Delivery Company LLC to Amend Its Certificate of Convenience and Necessity for the Dinosaur Switch – Longshore Switch 765-kV Transmission Line Project in Borden, Bosque, Brown, Callahan, Coke, Coleman, Comanche, Eastland, Erath, Glasscock, Hamilton, Hood, Howard, Jones, Mitchell, Nolan, Runnels, Shackelford, Somervell, Stephens, Sterling, and Taylor Counties",
-     "requested_action": "Extension of Time to Act on Motion(s) for Rehearing",
-     "staff": ""
-    },
-    {
-     "num": 13,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59399",
-     "title": "Application for Comanche Peak Power Company LLC for Approval of a Net Metering Arrangement Implementation",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 14,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59602",
-     "title": "Complaint of a customer against Reliant Energy Retail Services LLC",
-     "requested_action": "Preliminary Order",
-     "staff": ""
-    },
-    {
-     "num": 15,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59911",
-     "title": "Complaint of a customer against TXU Energy Retail Company, LLC",
-     "requested_action": "Preliminary Order",
-     "staff": ""
-    },
-    {
-     "num": 16,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59941",
-     "title": "Settlement Agreement and Report to Commission Regarding Gravity Power & Rental LLC’s Violations of 16 Texas Administrative Code §§ 25.53(c)(1) and (c)(3), Related to Filing Emergency Operations Plans and Annual EOP Updates or Affidavits",
-     "requested_action": "Final Order",
-     "staff": ""
-    },
-    {
-     "num": 17,
-     "section": "Contested Case Items",
-     "subsection": "Electric",
-     "kind": "Docket",
-     "control": "59943",
-     "title": "Joint Application of Willow Springs Wind Farm, LLC and Haskell DC Owner LLC for Approval of a Net Metering Arrangement",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 18,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Water",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action regarding implementation of state legislation affecting water and sewer companies, current and projected rulemakings and other projects, comments to other state agencies, and Commission priorities",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 19,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Communications",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action regarding implementation of state and federal legislation affecting telecommunications markets, current and projected rulemakings and other projects, comments to other state and federal agencies, and Commission priorities",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 20,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "55999",
-     "title": "Reports of the Electric Reliability Council of Texas",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 21,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "54445",
-     "title": "Review of Protocols Adopted by the Independent Organization",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 22,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "59288",
-     "title": "Review of §25.107",
-     "requested_action": "Recommended Adoption Order",
-     "staff": "Mackenzie Arthur and Lucy Considine"
-    },
-    {
-     "num": 23,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "59402",
-     "title": "Recommendation for Application Filing Schedule Under 16 TAC §25.60(h)(1)",
-     "requested_action": "Discussion and possible action",
-     "staff": "James Euton"
-    },
-    {
-     "num": 24,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "59523",
-     "title": "Implementation of PURA §35.153 - TDU and PGC Contracts for Electric Energy Storage",
-     "requested_action": "Recommended Adoption Order",
-     "staff": "Julie Blocker"
-    },
-    {
-     "num": 25,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "60154",
-     "title": "Petition for Rulemaking to Amend 16 TAC § 25.211(n) to Transition Distributed Generation Reporting from an Annual to a Monthly System",
-     "requested_action": "Discussion and possible action regarding rulemaking petition",
-     "staff": "David Smeltzer and Rizwaan Lakhani"
-    },
-    {
-     "num": 26,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "37344",
-     "title": "Information Related to the Entergy Regional State Committee",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 27,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "41211",
-     "title": "Information Related to the Organization of MISO States",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 28,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "41210",
-     "title": "Information Related to the Southwest Power Pool Regional State Committee",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 29,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "Project",
-     "control": "51879",
-     "title": "Information Related to the Western Energy Imbalance Market",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 30,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action on electric reliability; electric market development; power-to-choose website; ERCOT oversight; transmission planning, construction, and cost recovery; and electric reliability standards and organizations arising under federal law",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 31,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Electric",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action regarding implementation of state and federal legislation affecting electricity markets including current and projected rulemakings and other projects, comments to other state and federal agencies and Commission priorities",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 32,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "General",
-     "kind": "Project",
-     "control": "52761",
-     "title": "Statements Regarding Internal Management of the Public Utility Commission",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 33,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "General",
-     "kind": "Project",
-     "control": "59212",
-     "title": "CY 2026 Rulemaking Calendar",
-     "requested_action": "Discussion and possible action",
-     "staff": ""
-    },
-    {
-     "num": 34,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "General",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action regarding agency review by Sunset Advisory Commission, operating budget, strategic plan, appropriations request, project assignments, correspondence, staff reports, agency administrative issues, agency organization, fiscal matters and personnel policy",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 35,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "General",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action regarding customer service issues, including but not limited to correspondence and complaint issues",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 36,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "General",
-     "kind": "",
-     "control": "",
-     "title": "Discussion and possible action on infrastructure reliability, emergency man agement, and homeland security",
-     "requested_action": "",
-     "staff": ""
-    },
-    {
-     "num": 37,
-     "section": "Rules, Projects, And Miscellaneous Items",
-     "subsection": "Closed Session",
-     "kind": "",
-     "control": "",
-     "title": "Adjournment for closed session",
-     "requested_action": "",
-     "staff": ""
-    }
-   ]
+   "video_url": "https://www.adminmonitor.com/tx/puct/open_meeting/20261015/"
   },
   {
    "date": "2026-10-01",

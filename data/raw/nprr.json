@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08 16:36",
+ "fetched": "2026-12-09 19:42",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -144,7 +144,7 @@
    "id": "NPRR1295",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1295",
    "title": "GTC Exit Solutions",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2025-08-19",
@@ -152,6 +152,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) requires ERCOT to review Generic Transmission Constraint (GTC) exit alternatives filed on or after January 1, 2025 at least once every three years and to update the exit alternatives for the GTC if appropriate. ERCOT will review reports filed before January 1, 2025 at its discretion.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-10-28",
      "body": "TAC",
@@ -177,9 +183,14 @@
      "next": "Language Consideration"
     }
    ],
-   "document_count": 17,
+   "document_count": 18,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1295NPRR-18 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1295NPRR-18-Board-Report-120726.docx",
+     "posted": "2026-12-09"
+    },
     {
      "name": "1295NPRR-16 TAC Ballot 102826",
      "url": "https://www.ercot.com/files/docs/2026/10/30/1295NPRR-16-TAC-Ballot-102826.xls",
@@ -193,11 +204,6 @@
     {
      "name": "1295NPRR-14 PRS Ballot 091626",
      "url": "https://www.ercot.com/files/docs/2026/09/18/1295NPRR-14-PRS-Ballot-091626.xls",
-     "posted": "2026-09-18"
-    },
-    {
-     "name": "1295NPRR-15 PRS Report 091626",
-     "url": "https://www.ercot.com/files/docs/2026/09/18/1295NPRR-15-PRS-Report-091626.docx",
      "posted": "2026-09-18"
     }
    ]
@@ -597,14 +603,20 @@
    "id": "NPRR1340",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1340",
    "title": "Dispatchable Reliability Reserve Service Ancillary Service with Energy Storage Resource Participation",
-   "next_group": "BOARD",
-   "next_step": "Board for consideration",
+   "next_group": "PUCT",
+   "next_step": "PUCT for consideration",
    "status": "Pending",
    "posted": "2026-05-29",
    "sponsor": "ERCOT",
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) adds Energy Storage Resource (ESR) participation to the Dispatchable Reliability Reserve Service (DRRS) Ancillary Service. In addition to eligible Off-Line Generation Resources and On-Line Generation Resources, this provides the framework for ESRs to provide DRRS. ESR participation in DRRS would only be permitted using the discharge capability, not the charging capability (i.e., positive High Sustained Limit (HSL)).",
    "actions": [
+    {
+     "date": "2026-12-08",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "PUCT for consideration"
+    },
     {
      "date": "2026-11-18",
      "body": "TAC",
@@ -630,9 +642,14 @@
      "next": "PRS for consideration"
     }
    ],
-   "document_count": 29,
+   "document_count": 30,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1340NPRR-30 Board Report 120826",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1340NPRR-30-Board-Report-120826.docx",
+     "posted": "2026-12-09"
+    },
     {
      "name": "1340NPRR-28 TAC Ballot 111826",
      "url": "https://www.ercot.com/files/docs/2026/11/20/1340NPRR-28-TAC-Ballot-111826.xls",
@@ -646,11 +663,6 @@
     {
      "name": "1340NPRR-26 PRS Ballot 111126",
      "url": "https://www.ercot.com/files/docs/2026/11/12/1340NPRR-26-PRS-Ballot-111126.xls",
-     "posted": "2026-11-12"
-    },
-    {
-     "name": "1340NPRR-27 PRS Report 111126",
-     "url": "https://www.ercot.com/files/docs/2026/11/12/1340NPRR-27-PRS-Report-111126.docx",
      "posted": "2026-11-12"
     }
    ]
@@ -815,9 +827,14 @@
      "next": "Impact Analysis"
     }
    ],
-   "document_count": 8,
+   "document_count": 9,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1346NPRR-09 Board Report 120826",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1346NPRR-09-Board-Report-120826.docx",
+     "posted": "2026-12-09"
+    },
     {
      "name": "1346NPRR-07 TAC Ballot 102826",
      "url": "https://www.ercot.com/files/docs/2026/11/02/1346NPRR-07-TAC-Ballot-102826.xls",
@@ -831,11 +848,6 @@
     {
      "name": "1346NPRR-05 PRS Ballot 101426",
      "url": "https://www.ercot.com/files/docs/2026/10/16/1346NPRR-05-PRS-Ballot-101426.xls",
-     "posted": "2026-10-16"
-    },
-    {
-     "name": "1346NPRR-06 PRS Report 101426",
-     "url": "https://www.ercot.com/files/docs/2026/10/16/1346NPRR-06-PRS-Report-101426.docx",
      "posted": "2026-10-16"
     }
    ]

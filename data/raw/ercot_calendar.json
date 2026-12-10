@@ -1,16 +1,7 @@
 {
- "fetched": "2026-12-08 16:36",
+ "fetched": "2026-12-09 19:42",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-08",
-   "time": "10:00 AM",
-   "name": "Board of Directors Meeting",
-   "body": "Board of Directors",
-   "location": "ERCOT Austin",
-   "url": "https://www.ercot.com/calendar/12082026-Board-of-Directors-Meeting",
-   "key": true
-  },
   {
    "date": "2026-12-09",
    "time": "11:00 AM",
@@ -113,19 +104,19 @@
   {
    "date": "2026-12-14",
    "time": "9:30 AM",
-   "name": "OWG Meeting - Webex Only",
-   "body": "Operations Working Group",
+   "name": "TX SET/LP Meeting - Webex Only",
+   "body": "Texas Standard Electronic Transactions/Load Profiling Working Group",
    "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12142026-OWG-Meeting-_-Webex",
+   "url": "https://www.ercot.com/calendar/12142026-TX-SET_LP-Meeting-_",
    "key": false
   },
   {
    "date": "2026-12-14",
    "time": "9:30 AM",
-   "name": "TX SET/LP Meeting - Webex Only",
-   "body": "Texas Standard Electronic Transactions/Load Profiling Working Group",
+   "name": "OWG Meeting - Webex Only",
+   "body": "Operations Working Group",
    "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12142026-TX-SET_LP-Meeting-_",
+   "url": "https://www.ercot.com/calendar/12142026-OWG-Meeting-_-Webex",
    "key": false
   },
   {
@@ -221,15 +212,6 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "IBRWG Meeting - Webex Only",
-   "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-IBRWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-18",
-   "time": "9:30 AM",
    "name": "SAWG Meeting - Webex Only",
    "body": "Supply Analysis Working Group",
    "location": "(CANCELLED)",
@@ -237,10 +219,19 @@
    "key": false
   },
   {
+   "date": "2026-12-18",
+   "time": "9:30 AM",
+   "name": "IBRWG Meeting - Webex Only",
+   "body": "IBRWG Inverter-Based Resource Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12182026-IBRWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
    "date": "2026-12-24",
    "time": "9:30 AM",
    "name": "ERCOT observed holiday as defined by Protocol Section 2",
-   "body": "Supply Analysis Working Group",
+   "body": "IBRWG Inverter-Based Resource Working Group",
    "location": "",
    "url": "https://www.ercot.com/calendar/12242026-ERCOT-observed-holiday-as",
    "key": false
