@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 19:42",
+ "fetched": "2026-12-10 22:40",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -317,7 +317,7 @@
    "id": "NPRR1312",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1312",
    "title": "Revisions to the Standard Form Agreement (SFA)",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2025-11-26",
@@ -325,6 +325,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) amends the Standard Form Market Participant Agreement (“SFA”) for several reasons (see Justification for Revision below) and transfers certain sections of the SFA to the Protocols. Specifically, this NPRR: • Clarifies the definition of the ERCOT Protocols; • Establishes a new section regarding Notice, and modernizes the Notice language; • Transfers Breach and Default language from the SFA to the Protocols; • Amends the definition of a Force Majeure Event; • Amends sections in the SFA to conform with the Texas Supreme Court’s rulings in CPS Energy v. ERCOT; and • Amends the Standard Form Black Start Agreement and Standard Form Must Run Agreement to algin with revisions to the SFA by eliminating any duplicative language.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-10-28",
      "body": "TAC",
@@ -350,9 +356,14 @@
      "next": "Language Consideration"
     }
    ],
-   "document_count": 15,
+   "document_count": 16,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1312NPRR-16 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1312NPRR-16-Board-Report-120726.docx",
+     "posted": "2026-12-10"
+    },
     {
      "name": "1312NPRR-14 TAC Ballot 102826",
      "url": "https://www.ercot.com/files/docs/2026/11/06/1312NPRR-14-TAC-Ballot-102826.xls",
@@ -366,11 +377,6 @@
     {
      "name": "1312NPRR-12 PRS Ballot 101426",
      "url": "https://www.ercot.com/files/docs/2026/10/19/1312NPRR-12-PRS-Ballot-101426.xls",
-     "posted": "2026-10-19"
-    },
-    {
-     "name": "1312NPRR-13 PRS Report 101426",
-     "url": "https://www.ercot.com/files/docs/2026/10/19/1312NPRR-13-PRS-Report-101426-v2.docx",
      "posted": "2026-10-19"
     }
    ]
@@ -453,7 +459,7 @@
    "id": "NPRR1332",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1332",
    "title": "Related to PGRR146, Rename Quarterly Stability Assessment and Modify the Assessment Schedule",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-05-20",
@@ -461,6 +467,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) renames the stability assessment from quarterly stability assessment to qualifying stability assessment.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-10-28",
      "body": "TAC",
@@ -486,9 +498,14 @@
      "next": "Language Consideration"
     }
    ],
-   "document_count": 10,
+   "document_count": 11,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1332NPRR-11 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1332NPRR-11-Board-Report-120726.docx",
+     "posted": "2026-12-10"
+    },
     {
      "name": "1332NPRR-09 TAC Ballot 102826",
      "url": "https://www.ercot.com/files/docs/2026/11/06/1332NPRR-09-TAC-Ballot-102826.xls",
@@ -502,11 +519,6 @@
     {
      "name": "1332NPRR-07 PRS Ballot 091626",
      "url": "https://www.ercot.com/files/docs/2026/09/21/1332NPRR-07-PRS-Ballot-091626.xls",
-     "posted": "2026-09-21"
-    },
-    {
-     "name": "1332NPRR-08 PRS Report 091626",
-     "url": "https://www.ercot.com/files/docs/2026/09/21/1332NPRR-08-PRS-Report-091626.docx",
      "posted": "2026-09-21"
     }
    ]
@@ -671,7 +683,7 @@
    "id": "NPRR1343",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1343",
    "title": "Introduction of PTP Obligation Bid Fee in DAM",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-06-30",
@@ -679,6 +691,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) proposes the introduction of a bid fee for each inefficient hourly Point-to-Point (PTP) Obligation bid in the Day-Ahead Market (DAM). The fee will be assessed per inefficient PTP hourly bid and will be modifiable. Changes to the fee will be recommended by WMS, approved by TAC, and communicated to Market Participants in advance of the DAM run in which the change will take effect.",
    "actions": [
+    {
+     "date": "2026-12-08",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-11-18",
      "body": "TAC",
@@ -704,7 +722,7 @@
      "next": "Language Consideration"
     }
    ],
-   "document_count": 24,
+   "document_count": 25,
    "imm_documents": [
     {
      "name": "1343NPRR-09 IMM Comments 100226",
@@ -719,6 +737,11 @@
    ],
    "latest_documents": [
     {
+     "name": "1343NPRR-25 Board Report 120826",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1343NPRR-25-Board-Report-120826.docx",
+     "posted": "2026-12-10"
+    },
+    {
      "name": "1343NPRR-23 TAC Ballot 111826",
      "url": "https://www.ercot.com/files/docs/2026/11/20/1343NPRR-23-TAC-Ballot-111826.xls",
      "posted": "2026-11-20"
@@ -732,11 +755,6 @@
      "name": "1343NPRR-22 Revised Impact Analysis 111726",
      "url": "https://www.ercot.com/files/docs/2026/11/17/1343NPRR-22-Revised-Impact-Analysis-111726.docx",
      "posted": "2026-11-17"
-    },
-    {
-     "name": "1343NPRR-21 TCPA Comments 111626",
-     "url": "https://www.ercot.com/files/docs/2026/11/16/1343NPRR-21-TCPA-Comments-111626.docx",
-     "posted": "2026-11-16"
     }
    ]
   },
@@ -744,7 +762,7 @@
    "id": "NPRR1345",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1345",
    "title": "Extend NPRR1279 Sunset Date for Exceptional Fuel Cost Process",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-08-10",
@@ -752,6 +770,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) extends the sunset date established by NPRR1279, Reinstate Enhancements to the Exceptional Fuel Cost Process, from April 1, 2027 to April 1, 2030. The extension preserves the existing review and validation framework for Exceptional Fuel Cost submissions, including supporting documentation and fuel supply contracts submitted under the Exceptional Fuel Cost process, and provides additional time for ERCOT and stakeholders to evaluate long-term enhancements to the treatment of contractual fuel costs while maintaining an existing and operational process that has been actively used since implementation of NPRR1279.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-10-28",
      "body": "TAC",
@@ -771,9 +795,14 @@
      "next": "Impact Analysis Consideration"
     }
    ],
-   "document_count": 9,
+   "document_count": 10,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1345NPRR-10 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1345NPRR-10-Board-Report-120726.docx",
+     "posted": "2026-12-10"
+    },
     {
      "name": "1345NPRR-08 TAC Ballot 102826",
      "url": "https://www.ercot.com/files/docs/2026/11/06/1345NPRR-08-TAC-Ballot-102826.xls",
@@ -788,11 +817,6 @@
      "name": "1345NPRR-06 PRS Ballot 101426",
      "url": "https://www.ercot.com/files/docs/2026/10/19/1345NPRR-06-PRS-Ballot-101426.xls",
      "posted": "2026-10-19"
-    },
-    {
-     "name": "1345NPRR-07 PRS Report 101426",
-     "url": "https://www.ercot.com/files/docs/2026/10/19/1345NPRR-07-PRS-Report-101426-v2.docx",
-     "posted": "2026-10-19"
     }
    ]
   },
@@ -800,7 +824,7 @@
    "id": "NPRR1346",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1346",
    "title": "Updates to the Fuel Oil Price (FOP)",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-08-17",
@@ -808,6 +832,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) revises the transportation-cost allowance incorporated into the Fuel Oil Price (FOP) by increasing the adder from $0.05 per gallon to $0.10 per gallon. The NPRR updates the FOP definition in Section 2.1, Definitions. The revision maintains the existing fuel oil index methodology and conversion factor while updating a transportation-cost assumption that has remained substantially unchanged since implementation of the Nodal market more than 15 years ago. The proposed change improves the accuracy of fuel oil pricing assumptions used for reliability services and cost recovery calculations by better reflecting current transportation costs associated with the delivery and replenishment of fuel oil inventories.",
    "actions": [
+    {
+     "date": "2026-12-08",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-10-28",
      "body": "TAC",
@@ -944,7 +974,7 @@
    "id": "NPRR1350",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1350",
    "title": "Revisions to Section 22 Attachments A through N for the Market Participant Service Portal (MPSP)",
-   "next_group": "BOARD",
+   "next_group": "PUCT",
    "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-09-29",
@@ -952,6 +982,12 @@
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) continues the automation of outdated email-based form submissions by Market Participants to ERCOT, facilitating streamlined digital processing of these submissions via the Market Participant Service Portal (MPSP). These previously emailed forms will now be entered by MPs directly into the new portal. The forms themselves will remain in the Protocols so that stakeholders can see a visual of the information they will be prompted to enter into the portal and make revisions to the forms as needed. This NPRR also adds a yes/no checkbox and response line to Form 22E, Notification of Suspension of Operations, and Form 22H, Notification of Change of Resource Designation, to indicate a change in Pre-Assigned Congestion Revenue Rights (PCRR) eligibility.",
    "actions": [
+    {
+     "date": "2026-12-07",
+     "body": "BOARD",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-11-18",
      "body": "TAC",
@@ -971,9 +1007,14 @@
      "next": "Impact Analysis Consideration"
     }
    ],
-   "document_count": 8,
+   "document_count": 9,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1350NPRR-09 Board Report 120726",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1350NPRR-09-Board-Report-120726.docx",
+     "posted": "2026-12-10"
+    },
     {
      "name": "1350NPRR-07 TAC Ballot 111826",
      "url": "https://www.ercot.com/files/docs/2026/11/18/1350NPRR-07-TAC-Ballot-111826.xls",
@@ -987,11 +1028,6 @@
     {
      "name": "1350NPRR-05 PRS Ballot 111126",
      "url": "https://www.ercot.com/files/docs/2026/11/13/1350NPRR-05-PRS-Ballot-111126.xls",
-     "posted": "2026-11-13"
-    },
-    {
-     "name": "1350NPRR-06 PRS Report 111126",
-     "url": "https://www.ercot.com/files/docs/2026/11/13/1350NPRR-06-PRS-Report-111126.docx",
      "posted": "2026-11-13"
     }
    ]
@@ -1095,16 +1131,33 @@
    "url": "https://www.ercot.com/mktrules/issues/NPRR1353",
    "title": "SCED Constraint Data and Shift Factor Reports",
    "next_group": "PRS",
-   "next_step": "Language Consideration",
+   "next_step": "Impact Analysis Consideration",
    "status": "Pending",
    "posted": "2026-11-05",
    "sponsor": "Vistra",
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) revises the posting timeline on the Market Information System (MIS) Secure Area of Security-Constrained Economic Dispatch (SCED) output from hourly to after every SCED interval in Section 6.5.7.1.13. The proposed change would improve market transparency and operational efficiency by publishing data ERCOT already calculates at the same cadence as the underlying SCED process, enabling Market Participants to respond to system conditions in Real-Time.",
-   "actions": [],
-   "document_count": 1,
+   "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Recommended for Approval",
+     "next": "Impact Analysis Consideration"
+    }
+   ],
+   "document_count": 3,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1353NPRR-02 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1353NPRR-02-PRS-Ballot-120926.xls",
+     "posted": "2026-12-10"
+    },
+    {
+     "name": "1353NPRR-03 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1353NPRR-03-PRS-Report-120926.docx",
+     "posted": "2026-12-10"
+    },
     {
      "name": "1353NPRR-01 SCED Constraint and Shift Factor Reports 110526",
      "url": "https://www.ercot.com/files/docs/2026/11/05/1353NPRR-01-SCED-Constraint-and-Shift-Factor-Reports-110526.docx",
@@ -1117,24 +1170,41 @@
    "url": "https://www.ercot.com/mktrules/issues/NPRR1354",
    "title": "General Improvements to the Firm Fuel Supply Service",
    "next_group": "PRS",
-   "next_step": "PRS for language consideration",
+   "next_step": "PRS for consideration",
    "status": "Pending",
    "posted": "2026-11-24",
    "sponsor": "ERCOT",
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) makes general improvements to the Firm Fuel Supply Service (FFSS) based on lessons learned from initial implementation and the first FFSS Obligation Period under Phase 3. One of the primary improvements is that it allows a Qualified Scheduling Entity (QSE) to restore an FFSS Resource’s (FFSSR’s) emissions credits or permit allowances after its third FFSS deployment, either by purchasing additional allowances or by reallocating existing allowances from other Resources in the QSE’s fleet, with ERCOT approval and control room notifications. It also creates new Section 6.6.14.2, Firm Fuel Supply Service Emissions Credits or Permit Allowance Replacement Costs Recovery, so these costs are recovered and reported separately from fuel replacement costs. The NPRR also revises timelines and program requirements in Section 3.14.5, Firm Fuel Supply Service. A QSE must give 24 hours’ notice, instead of six, before it exhausts its emissions credits or permit allowances. ERCOT’s deployment report to the Technical Advisory Committee is due 50 days, instead of 45, after the end of the FFSS Obligation Period. Alternate FFSSRs must share the same substation and the same pipeline and storage system as the primary Resource, and the NPRR adds ERCOT audit and site-access provisions. Section 8.1.1.2.1.6, Firm Fuel Supply Service Resource Qualification, Testing, Decertification, and Recertification, is clarified so that an FFSSR is not subject to Hourly Standby Fee claw back or withholding for unavailability after exhausting its fuel or emissions credits or permit allowance. The NPRR also clarifies decertification timing and the process for replacement of decertified capacity. The NPRR revises Section 22, Attachment F, Firm Fuel Supply Service Agreement, to streamline certain aspects. The Agreement becomes effective when the last Party signs it, and its term runs through the FFSS Obligation Period End Date. References to subsection (c)(2) of 16 Texas Administrative Code § 25.52 are removed in order to allow for alternate means of designation as a Critical Natural Gas Facility under subsection (h)(2). The NPRR also adds the Firm Gas Storage Agreement requirement for contractual off-site Resources, aligns the language with current Protocols, PURA, and PUCT rules, and makes other clean-up edits. The NPRR does not change the FFSS Offer Cap methodology or the eligibility, qualification, or performance requirements for Resources providing FFSS.",
-   "actions": [],
-   "document_count": 2,
+   "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Deferred/Tabled",
+     "next": "PRS for consideration"
+    }
+   ],
+   "document_count": 5,
    "imm_documents": [],
    "latest_documents": [
     {
-     "name": "1354NPRR-01 General Improvements to the Firm Fuel Supply Service 112426",
-     "url": "https://www.ercot.com/files/docs/2026/11/24/1354NPRR-01-General-Improvements-to-the-Firm-Fuel-Supply-Service-112426.docx",
-     "posted": "2026-11-24"
+     "name": "1354NPRR-05 Vistra Comments 121026",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/1354NPRR-05-Vistra-Comments-121026.docx",
+     "posted": "2026-12-10"
     },
     {
-     "name": "1354NPRR-02 Impact Analysis 112426",
-     "url": "https://www.ercot.com/files/docs/2026/11/24/1354NPRR-02-Impact-Analysis-112426.docx",
+     "name": "1354NPRR-03 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1354NPRR-03-PRS-Ballot-120926.xls",
+     "posted": "2026-12-09"
+    },
+    {
+     "name": "1354NPRR-04 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1354NPRR-04-PRS-Report-120926.docx",
+     "posted": "2026-12-09"
+    },
+    {
+     "name": "1354NPRR-01 General Improvements to the Firm Fuel Supply Service 112426",
+     "url": "https://www.ercot.com/files/docs/2026/11/24/1354NPRR-01-General-Improvements-to-the-Firm-Fuel-Supply-Service-112426.docx",
      "posted": "2026-11-24"
     }
    ]
@@ -1171,16 +1241,33 @@
    "url": "https://www.ercot.com/mktrules/issues/NPRR1356",
    "title": "Protocol Cleanup of Section 16.11, Financial Security for Counter-Parties",
    "next_group": "PRS",
-   "next_step": "PRS for language consideration",
+   "next_step": "PRS for consideration",
    "status": "Pending",
    "posted": "2026-11-24",
    "sponsor": "ERCOT",
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) simplifies and clarifies the Counter-Party credit exposure and Financial Security provisions by consolidating Total Potential Exposure Any (TPEA) and Total Potential Exposure Secured (TPES) into a single Total Potential Exposure (TPE) structure. The NPRR restructures the Minimum Current Exposure (MCE) provisions to more clearly identify the applicable exposure components and formulas and simplifies the corresponding Financial Security and Available Credit Limit (ACL) provisions. The NPRR also makes related clarifying and conforming revisions to CRR Future Credit Exposure (CRRFCE), Initial Estimated Liability (IEL), Estimated Aggregate Liability (EAL), credit monitoring, and other affected credit provisions. These revisions do not change the underlying credit exposure calculation methodology.",
-   "actions": [],
-   "document_count": 2,
+   "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Deferred/Tabled",
+     "next": "PRS for consideration"
+    }
+   ],
+   "document_count": 4,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1356NPRR-03 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1356NPRR-03-PRS-Ballot-120926.xls",
+     "posted": "2026-12-09"
+    },
+    {
+     "name": "1356NPRR-04 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/09/1356NPRR-04-PRS-Report-120926.docx",
+     "posted": "2026-12-09"
+    },
     {
      "name": "1356NPRR-01 Protocol Cleanup of Section 16.11, Financial Security for Counter-Parties 112426",
      "url": "https://www.ercot.com/files/docs/2026/11/24/1356NPRR-01-Protocol-Cleanup-of-Section-16.11-Financial-Security-for-Counter-Parties-112426.docx",

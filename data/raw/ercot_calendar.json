@@ -1,34 +1,7 @@
 {
- "fetched": "2026-12-09 19:42",
+ "fetched": "2026-12-10 22:40",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-09",
-   "time": "11:00 AM",
-   "name": "MWG Meeting",
-   "body": "Metering Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12092026-MWG-Meeting",
-   "key": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "9:30 AM",
-   "name": "SSWG Meeting - Webex Only",
-   "body": "Steady State Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12092026-SSWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "9:30 AM",
-   "name": "PRS Meeting",
-   "body": "Protocol Revisions Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12092026-PRS-Meeting",
-   "key": true
-  },
   {
    "date": "2026-12-10",
    "time": "1:00 PM",
@@ -68,11 +41,11 @@
   {
    "date": "2026-12-11",
    "time": "9:30 AM",
-   "name": "WMWG Meeting",
-   "body": "Wholesale Market Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12112026-WMWG-Meeting",
-   "key": true
+   "name": "RIWG Meeting - Webex Only",
+   "body": "Resource Integration Working Group",
+   "location": "(CANCELLED) Monday, Dec 14, 2026",
+   "url": "https://www.ercot.com/calendar/12112026-RIWG-Meeting-_-Webex",
+   "key": false
   },
   {
    "date": "2026-12-14",
@@ -104,15 +77,6 @@
   {
    "date": "2026-12-14",
    "time": "9:30 AM",
-   "name": "TX SET/LP Meeting - Webex Only",
-   "body": "Texas Standard Electronic Transactions/Load Profiling Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12142026-TX-SET_LP-Meeting-_",
-   "key": false
-  },
-  {
-   "date": "2026-12-14",
-   "time": "9:30 AM",
    "name": "OWG Meeting - Webex Only",
    "body": "Operations Working Group",
    "location": "Webex",
@@ -122,10 +86,19 @@
   {
    "date": "2026-12-15",
    "time": "1:00 PM",
-   "name": "PLWG Meeting",
-   "body": "Planning Working Group",
+   "name": "Workshop 5a - CTP Planning focused",
+   "body": "Regional Planning Group",
    "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12152026-PLWG-Meeting",
+   "url": "https://www.ercot.com/calendar/12152026-Workshop-5a-_-CTP",
+   "key": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "9:30 AM",
+   "name": "NDSWG Meeting - Webex Only",
+   "body": "Network Data Support Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12152026-NDSWG-Meeting-_-Webex",
    "key": false
   },
   {
@@ -140,46 +113,28 @@
   {
    "date": "2026-12-15",
    "time": "9:30 AM",
-   "name": "NDSWG Meeting - Webex Only",
-   "body": "Network Data Support Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12152026-NDSWG-Meeting-_-Webex",
+   "name": "PLWG Meeting",
+   "body": "Planning Working Group",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/12152026-PLWG-Meeting",
    "key": false
   },
   {
    "date": "2026-12-16",
    "time": "1:00 PM",
-   "name": "Future-Ready Identity and Access Management (IAM) and Market Participant Service Portal (MPSP) Workshop 2",
-   "body": "Performance, Disturbance, Compliance Working Group",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12162026-Future_Ready-Identity-and-Access",
+   "name": "CFSG Meeting - Webex Only",
+   "body": "Credit Finance Sub Group",
+   "location": "(CANCELLED)",
+   "url": "https://www.ercot.com/calendar/12162026-CFSG-Meeting-_-Webex",
    "key": false
   },
   {
    "date": "2026-12-16",
    "time": "2:00 PM",
    "name": "Training for Large Load Portal - Webex Only",
-   "body": "Performance, Disturbance, Compliance Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load",
-   "key": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "9:30 AM",
-   "name": "CFSG Meeting - Webex Only",
    "body": "Credit Finance Sub Group",
    "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12162026-CFSG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "9:30 AM",
-   "name": "PDCWG Meeting - Webex Only",
-   "body": "Performance, Disturbance, Compliance Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12162026-PDCWG-Meeting-_-Webex",
+   "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load",
    "key": false
   },
   {

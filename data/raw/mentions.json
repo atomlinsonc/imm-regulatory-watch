@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-09 19:42",
- "since": "2026-09-10",
- "documents_scanned": 123,
+ "fetched": "2026-12-10 22:40",
+ "since": "2026-09-11",
+ "documents_scanned": 131,
  "mentions": [
   {
    "item": 164,
@@ -144,6 +144,44 @@
    ]
   },
   {
+   "item": 170,
+   "date": "2026-12-10",
+   "party": "ERCOT",
+   "type": "PL",
+   "description": "NOTICE OF RECOMMENDED APPROVAL OF REVISION REQUESTS BY ERCOT BOARD OF DIRECTORS",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=170",
+   "control": "54445",
+   "style": "Review of Protocols Adopted by the Independent Organization",
+   "mention_count": 25,
+   "pages": 427,
+   "snippets": [
+    {
+     "page": 8,
+     "text": "Independent Market Monitor Opinion IMM has no opinion on NPRR1295."
+    },
+    {
+     "page": 17,
+     "text": "Independent Market Monitor Opinion IMM has no opinion on NPRR1312."
+    },
+    {
+     "page": 19,
+     "text": "Market Participants, the Independent Market Monitor (IMM), and ERCOT shall abide by these Protocols."
+    },
+    {
+     "page": 20,
+     "text": "(5) To the extent that Other Binding Documents are not in conflict with these Protocols or with an Agreement to which it is a party, each Market Participant, the IMM, and ERCOT shall abide by the Other Binding Documents."
+    },
+    {
+     "page": 39,
+     "text": "The Independent Market Monitor (IMM), and its directors, officers, employees, and agents, shall not be liable to any person or Entity for any act or omission, other than an act or omission constituting gross negligence or intentional misconduct, including but not limited to liability for any financial loss, loss of economic advantage, opportunity c"
+    },
+    {
+     "page": 39,
+     "text": "tional misconduct, including but not limited to liability for any financial loss, loss of economic advantage, opportunity cost, or actual, direct, indirect, or consequential damages of any kind resulting from or attributable to any such act or omission of the IMM, as long as such act or omission arose from or is related to matters within the scope of the IMM' s authority arising under or relating to PURA §39.1515 and P.U.C St-JBST."
+    }
+   ]
+  },
+  {
    "item": 283,
    "date": "2026-09-11",
    "party": "PUC OPDM",
@@ -188,6 +226,24 @@
     {
      "page": 64,
      "text": "The IMM identified two concerns with the original construction."
+    }
+   ]
+  },
+  {
+   "item": 77,
+   "date": "2026-12-10",
+   "party": "PUC RULES & PROJECTS",
+   "type": "PRJ",
+   "description": "OM Item No. 19 - (Staff Recommendation) Order Adopting Amended §25.192, Amended §25.193, and New §25.252",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=77",
+   "control": "58000",
+   "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region",
+   "mention_count": 1,
+   "pages": 212,
+   "snippets": [
+    {
+     "page": 5,
+     "text": "2 (NRG); Occidental Chemical Corporation (OxyChem); Office of Public Utility Counsel (OPUC); 3 Oncor Electric Delivery Company LLC (Oncor); Potomac Economics; The City of Austin d/b/a 4 Austin Energy, Bandera Electric Cooperative, Inc., CPS Energy, and South Texas Electric 5 Cooperative, Inc."
     }
    ]
   },
@@ -372,6 +428,28 @@
     {
      "page": 65,
      "text": "ge HSL of gas-fired generators MW 46,458 46,176 45,754 MW of FFSS cleared MW 3,320 4,195 4,250 MW of gas-fired generators with FFSS cost allocation MW 43,138 41,981 41,504 Allocated FFSS costs $/MW-year 682 1,010 1,090 In terms of costs of providing FFSS, the Independent Market Monitor (IMM) for the ERCOT Region stated that the purpose of FFSS is to \"incentivize fuel storage inventories\" and that resources require FFSS payments to \"procure and maintain infrastructure to store large volumes of fuel oil\".33 The Team noticed that in 2023-24 and 2024-25, the total FFSS procurement cost (before subtracti"
+    }
+   ]
+  },
+  {
+   "item": 101,
+   "date": "2026-12-10",
+   "party": "ERCOT",
+   "type": "LTRS",
+   "description": "ERCOT’S DATA CENTER STATE AND COMMUNITY IMPACT REPORT",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=101",
+   "control": "59142",
+   "style": "Review of ERCOT's Interconnection Process for Large Loads",
+   "mention_count": 2,
+   "pages": 49,
+   "snippets": [
+    {
+     "page": 40,
+     "text": "https://escholarship.org/uc/item/33m6w3x0 [B16] Potomac Economics."
+    },
+    {
+     "page": 40,
+     "text": "2025 State of the Market Report for the ERCOT Electricity Markets, Independent Market Monitor for ERCOT, May 2026 (Table 1: Average Annual Real-Time Energy Market Prices by Zone)."
     }
    ]
   },
@@ -642,6 +720,44 @@
     {
      "page": 8,
      "text": "Before TSSA can offer specific proposed modifications, ERCOT and the IMM should first analytically model pricing outcomes under different designs of the ASDCs to determine the options that best provides robust price signals to minimize out-of-market interventions in the long run and generate sufficient revenues for a new entrant to recover its Cost of New Entry (CONE)."
+    }
+   ]
+  },
+  {
+   "item": 21,
+   "date": "2026-12-10",
+   "party": "PUC MARKET ANALYSIS",
+   "type": "PRJ",
+   "description": "Staff Memo Summarizing Comments and Recommendations",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59550&itemNumber=21",
+   "control": "59550",
+   "style": "QUINQUENNIAL REVIEW OF SYSTEM-WIDE OFFER CAP PROGRAM UNDER 16 TAC 25.509(d)",
+   "mention_count": 17,
+   "pages": 13,
+   "snippets": [
+    {
+     "page": 4,
+     "text": "rporate Services Company (Vistra)11 • Texas Energy Buyers Alliance (TEBA)12 • Texas Industrial Energy Consumers (TIEC)13 • Advanced Power Alliance and American Clean Power Association (APA/ACPA)14 • Texas Solar+Storage Association (TSSA)15 • Jupiter Powerl6 • Potomac Economics (IMM~17 Holistic Review of the Market As an initial matter, several comments expressed concern that the Commission would consider these system-wide offer cap programs in isolation without considering necessary changes to the broader ERCOT market design."
+    },
+    {
+     "page": 4,
+     "text": "mpany (Vistra)11 • Texas Energy Buyers Alliance (TEBA)12 • Texas Industrial Energy Consumers (TIEC)13 • Advanced Power Alliance and American Clean Power Association (APA/ACPA)14 • Texas Solar+Storage Association (TSSA)15 • Jupiter Powerl6 • Potomac Economics (IMM~17 Holistic Review of the Market As an initial matter, several comments expressed concern that the Commission would consider these system-wide offer cap programs in isolation without considering necessary changes to the broader ERCOT market design."
+    },
+    {
+     "page": 4,
+     "text": "59550, Potomac Economics Comments on System Wide Offer Cap via P-59550 (Sep."
+    },
+    {
+     "page": 4,
+     "text": "18,2026) (IMM Comments)."
+    },
+    {
+     "page": 5,
+     "text": "o Shell Energy supported increasing HCAP to at least $9,000/MWh, highlighting the support for long-term resource adequacy and the current disconnect between the Commission's approved VOLL and HCAP.26 o The IMM recommended that the Commission consider increasing the maximum prices that are allowed to clear, consistent with the planning VOLL approved by the Commission, and that HCAP should be increased as high as the market can clear."
+    },
+    {
+     "page": 5,
+     "text": "27 IMM Comments at 6."
     }
    ]
   }

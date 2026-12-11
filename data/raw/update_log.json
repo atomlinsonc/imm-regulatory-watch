@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-10-12 00:54",
-  "changes": [
-   "First pull"
-  ],
-  "sources_ok": 7,
-  "sources": 7
- },
- {
   "at": "2026-10-12 01:12",
   "changes": [],
   "sources_ok": 7,
@@ -502,6 +494,23 @@
    "2 new filings in watched projects: 59399 (1), 58000 (1)",
    "NPRR1340 moved from BOARD to PUCT",
    "NPRR1295 moved from BOARD to PUCT"
+  ],
+  "sources_ok": 7,
+  "sources": 7
+ },
+ {
+  "at": "2026-12-10 22:40",
+  "changes": [
+   "Outcome lists posted for the December 11 open meeting",
+   "9 new filings in watched projects: 59399 (3), 59142 (2), 58000 (2), 59550 (1)",
+   "NPRR1343 moved from BOARD to PUCT",
+   "NPRR1345 moved from BOARD to PUCT",
+   "NPRR1346 moved from BOARD to PUCT",
+   "NPRR1312 moved from BOARD to PUCT",
+   "NPRR1332 moved from BOARD to PUCT",
+   "NPRR1350 moved from BOARD to PUCT",
+   "4 new filings that refer to the IMM",
+   "1 new commissioner memo"
   ],
   "sources_ok": 7,
   "sources": 7

@@ -1,128 +1,78 @@
 {
- "fetched": "2026-12-09 19:42",
+ "fetched": "2026-12-10 22:40",
  "notice": {
-  "item": 164,
-  "date": "2026-09-21",
+  "item": 170,
+  "date": "2026-12-10",
   "party": "ERCOT",
   "type": "PL",
   "description": "NOTICE OF RECOMMENDED APPROVAL OF REVISION REQUESTS BY ERCOT BOARD OF DIRECTORS",
-  "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=164"
+  "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=170"
  },
  "opinions": [
   {
-   "request": "NPRR1214",
+   "request": "NPRR1295",
+   "position": "No opinion",
+   "statement": "IMM has no opinion on NPRR1295."
+  },
+  {
+   "request": "NPRR1312",
+   "position": "No opinion",
+   "statement": "IMM has no opinion on NPRR1312."
+  },
+  {
+   "request": "NPRR1317",
+   "position": "No opinion",
+   "statement": "IMM has no opinion on NPRR1317."
+  },
+  {
+   "request": "NPRR1332",
+   "position": "No opinion",
+   "statement": "IMM has no opinion on NPRR1332."
+  },
+  {
+   "request": "NPRR1340",
    "position": "Supports",
-   "statement": "IMM supports NPRR1214. (See 6/22/26 IMM comments)"
+   "statement": "IMM supports NPRR1340."
   },
   {
-   "request": "NPRR1286",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1286."
-  },
-  {
-   "request": "NPRR1292",
+   "request": "NPRR1343",
    "position": "Supports",
-   "statement": "IMM supports NPRR1292."
+   "statement": "IMM supports NPRR1343."
   },
   {
-   "request": "NPRR1301",
+   "request": "NPRR1345",
    "position": "Supports",
-   "statement": "IMM supports NPRR1301."
+   "statement": "IMM supports NPRR1345."
   },
   {
-   "request": "NPRR1319",
+   "request": "NPRR1346",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1319."
+   "statement": "IMM has no opinion on NPRR1346."
   },
   {
-   "request": "NPRR1320",
+   "request": "NPRR1350",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1320."
+   "statement": "IMM has no opinion on NPRR1350."
   },
   {
-   "request": "NPRR1326",
-   "position": "Supports",
-   "statement": "IMM supports NPRR1326."
-  },
-  {
-   "request": "NPRR1328",
+   "request": "NOGRR288",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1328 since it is statutory."
+   "statement": "IMM has no opinion on NOGRR288."
   },
   {
-   "request": "NPRR1329",
+   "request": "PGRR122",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1329."
+   "statement": "IMM has no opinion on PGRR122."
   },
   {
-   "request": "NPRR1331",
+   "request": "PGRR140",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1331."
+   "statement": "IMM has no opinion on PGRR140."
   },
   {
-   "request": "NPRR1335",
+   "request": "PGRR146",
    "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1335."
-  },
-  {
-   "request": "NPRR1336",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1336."
-  },
-  {
-   "request": "NPRR1337",
-   "position": "Supports",
-   "statement": "IMM supports NPRR1337. (See 8/11/26 IMM comments)"
-  },
-  {
-   "request": "NPRR1338",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1338."
-  },
-  {
-   "request": "NPRR1339",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1339."
-  },
-  {
-   "request": "NPRR1341",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1341."
-  },
-  {
-   "request": "NPRR1342",
-   "position": "Supports",
-   "statement": "IMM supports NPRR1342."
-  },
-  {
-   "request": "NPRR1344",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NPRR1344."
-  },
-  {
-   "request": "COPMGRR051",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on COPMGRR051."
-  },
-  {
-   "request": "NOGRR287",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on NOGRR287."
-  },
-  {
-   "request": "PGRR144",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on PGRR144."
-  },
-  {
-   "request": "SMOGRR031",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on SMOGRR031."
-  },
-  {
-   "request": "VCMRR043",
-   "position": "No opinion",
-   "statement": "IMM has no opinion on VCMRR043."
+   "statement": "IMM has no opinion on PGRR146."
   }
  ]
 }

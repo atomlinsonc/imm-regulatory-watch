@@ -1,8 +1,18 @@
 {
- "fetched": "2026-12-09 19:42",
- "since": "2026-10-25",
+ "fetched": "2026-12-10 22:39",
+ "since": "2026-10-26",
  "dockets_checked": 24,
  "memos": [
+  {
+   "item": 104,
+   "date": "2026-12-10",
+   "party": "PUC OPDM",
+   "type": "PL",
+   "description": "CHAIRMAN GLEESON AND COMMISSIONER HJALTMAN MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=104",
+   "control": "59399",
+   "style": "JOINT APPLICATION OF COMANCHE PEAK POWER COMPANY LLC AND AMAZON DATA SERVICES, INC. FOR APPROVAL OF A NET METERING ARRANGEMENT"
+  },
   {
    "item": 195,
    "date": "2026-12-02",

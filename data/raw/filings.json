@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 19:41",
+ "fetched": "2026-12-10 22:38",
  "projects": {
   "34677": {
    "control": "34677",
@@ -1587,6 +1587,14 @@
      "type": "PRJ",
      "description": "ORDER APPROVING 2027 ERCOT METHODOLOGIES FOR DETERMINING MINIMUM ANCILLARY SERVICE REQUIREMENTS",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=169"
+    },
+    {
+     "item": 170,
+     "date": "2026-12-10",
+     "party": "ERCOT",
+     "type": "PL",
+     "description": "NOTICE OF RECOMMENDED APPROVAL OF REVISION REQUESTS BY ERCOT BOARD OF DIRECTORS",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=170"
     }
    ],
    "style": "Review of Protocols Adopted by the Independent Organization"
@@ -4737,6 +4745,22 @@
      "type": "COM",
      "description": "Supplemental Comments of Skybox Datacenters LLC",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=75"
+    },
+    {
+     "item": 76,
+     "date": "2026-12-10",
+     "party": "SIERRA CLUB",
+     "type": "COM",
+     "description": "Additional comments on Project 58000",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=76"
+    },
+    {
+     "item": 77,
+     "date": "2026-12-10",
+     "party": "PUC RULES & PROJECTS",
+     "type": "PRJ",
+     "description": "OM Item No. 19 - (Staff Recommendation) Order Adopting Amended §25.192, Amended §25.193, and New §25.252",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=77"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -8809,6 +8833,22 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=99"
+    },
+    {
+     "item": 100,
+     "date": "2026-12-10",
+     "party": "ERCOT",
+     "type": "LTRS",
+     "description": "ERCOT BATCH ZERO ELIGIBILITY VERIFICATION AND AUDIT REPORT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=100"
+    },
+    {
+     "item": 101,
+     "date": "2026-12-10",
+     "party": "ERCOT",
+     "type": "LTRS",
+     "description": "ERCOT’S DATA CENTER STATE AND COMMUNITY IMPACT REPORT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=101"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"
@@ -9671,6 +9711,30 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=102"
+    },
+    {
+     "item": 103,
+     "date": "2026-12-09",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=103"
+    },
+    {
+     "item": 104,
+     "date": "2026-12-10",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "CHAIRMAN GLEESON AND COMMISSIONER HJALTMAN MEMORANDUM",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=104"
+    },
+    {
+     "item": 105,
+     "date": "2026-12-10",
+     "party": "COMANCHE PEAK POWER COMPANY LLC",
+     "type": "PL",
+     "description": "Applicants', Commission Staff's, and Oncor's Joint Corrections to the Revised Proposed Order",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=105"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"
@@ -9838,6 +9902,14 @@
      "type": "COM",
      "description": "IMM Comments (revised)",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59550&itemNumber=20"
+    },
+    {
+     "item": 21,
+     "date": "2026-12-10",
+     "party": "PUC MARKET ANALYSIS",
+     "type": "PRJ",
+     "description": "Staff Memo Summarizing Comments and Recommendations",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59550&itemNumber=21"
     }
    ],
    "style": "QUINQUENNIAL REVIEW OF SYSTEM-WIDE OFFER CAP PROGRAM UNDER 16 TAC 25.509(d)"
