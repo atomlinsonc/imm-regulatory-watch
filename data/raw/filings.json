@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10 22:38",
+ "fetched": "2026-12-11 22:27",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4761,6 +4761,30 @@
      "type": "PRJ",
      "description": "OM Item No. 19 - (Staff Recommendation) Order Adopting Amended §25.192, Amended §25.193, and New §25.252",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=77"
+    },
+    {
+     "item": 78,
+     "date": "2026-12-11",
+     "party": "TCPA",
+     "type": "LTRS",
+     "description": "TCPA Letter & Independent Analysis",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=78"
+    },
+    {
+     "item": 79,
+     "date": "2026-12-11",
+     "party": "Voltus, Inc.",
+     "type": "COM",
+     "description": "Voltus Comments on Project 58000",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=79"
+    },
+    {
+     "item": 80,
+     "date": "2026-12-11",
+     "party": "Antora Energy",
+     "type": "COM",
+     "description": "ANTORA COMMENTS ON THE RECOMMENDED ADOPTION ORDER",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=80"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -9735,6 +9759,22 @@
      "type": "PL",
      "description": "Applicants', Commission Staff's, and Oncor's Joint Corrections to the Revised Proposed Order",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=105"
+    },
+    {
+     "item": 106,
+     "date": "2026-12-11",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "ORDER",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=106"
+    },
+    {
+     "item": 107,
+     "date": "2026-12-11",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "OUTGOING FINAL MAIL LOG",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59399&itemNumber=107"
     }
    ],
    "style": "Application for Comanche Peak Power Company LLC and Amazon Data Services, Inc. for Approval of a Net Metering Arrangement"
@@ -9763,7 +9803,7 @@
      "item": 3,
      "date": "2026-09-17",
      "party": "TPPA",
-     "type": "COM",
+     "type": "PL",
      "description": "Texas Public Power Association (TPPA) response to questions for comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59550&itemNumber=3"
     },

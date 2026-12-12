@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-10 22:40",
- "since": "2026-09-11",
- "documents_scanned": 131,
+ "fetched": "2026-12-11 22:28",
+ "since": "2026-09-12",
+ "documents_scanned": 132,
  "mentions": [
   {
    "item": 164,
@@ -178,24 +178,6 @@
     {
      "page": 39,
      "text": "tional misconduct, including but not limited to liability for any financial loss, loss of economic advantage, opportunity cost, or actual, direct, indirect, or consequential damages of any kind resulting from or attributable to any such act or omission of the IMM, as long as such act or omission arose from or is related to matters within the scope of the IMM' s authority arising under or relating to PURA §39.1515 and P.U.C St-JBST."
-    }
-   ]
-  },
-  {
-   "item": 283,
-   "date": "2026-09-11",
-   "party": "PUC OPDM",
-   "type": "PRJ",
-   "description": "ORDER GRANTING GOOD CAUSE EXCEPTION",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=283",
-   "control": "55999",
-   "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS",
-   "mention_count": 1,
-   "pages": 4,
-   "snippets": [
-    {
-     "page": 3,
-     "text": "By August 20,2026, seven sets of stakeholder comments had been filed, including by the Independent Market Monitor (IMM)."
     }
    ]
   },

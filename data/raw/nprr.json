@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10 22:40",
+ "fetched": "2026-12-11 22:28",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1220,10 +1220,27 @@
    "sponsor": "ERCOT",
    "urgent": "No",
    "description": "This Nodal Protocol Revision Request (NPRR) addresses the implementation of an electronic Real-Time operations communication tool under System Change Request (SCR) 820, Operator Real-Time Messaging During Emergency, which facilitated the development of the system/tool without revising the Protocols. Therefore, this NPRR (together with companion NOGRR292) makes the revisions needed for SCR820's implementation. This NPRR: 1) Adds the new, defined term \"Electronic Real-Time Operations Communications\"; 2) Updates references that currently require verbal/voice/Hotline notifications such that these obligations will no longer be tied exclusively to these methods; and 3) Adds Electronic Real-Time Operations Communications as a recognized communication channel for each Qualified Scheduling Entity (QSE), Data Agent-Only QSE, and Transmission Operator (TO).",
-   "actions": [],
-   "document_count": 2,
+   "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Deferred/Tabled",
+     "next": "Language Consideration"
+    }
+   ],
+   "document_count": 4,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1355NPRR-03 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/11/1355NPRR-03-PRS-Ballot-120926.xls",
+     "posted": "2026-12-11"
+    },
+    {
+     "name": "1355NPRR-04 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/11/1355NPRR-04-PRS-Report-120926.docx",
+     "posted": "2026-12-11"
+    },
     {
      "name": "1355NPRR-01 Implementation of Electronic Real-Time Operations Communications 112426",
      "url": "https://www.ercot.com/files/docs/2026/11/24/1355NPRR-01-Implementation-of-Electronic-Real-Time-Operations-Communications-112426.docx",

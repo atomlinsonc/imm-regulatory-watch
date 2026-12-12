@@ -1,11 +1,5 @@
 [
  {
-  "at": "2026-10-12 01:12",
-  "changes": [],
-  "sources_ok": 7,
-  "sources": 7
- },
- {
   "at": "2026-10-12 15:26",
   "changes": [
    "3 new filings in watched projects: 59399 (2), 59115 (1)"
@@ -511,6 +505,14 @@
    "NPRR1350 moved from BOARD to PUCT",
    "4 new filings that refer to the IMM",
    "1 new commissioner memo"
+  ],
+  "sources_ok": 7,
+  "sources": 7
+ },
+ {
+  "at": "2026-12-11 22:28",
+  "changes": [
+   "5 new filings in watched projects: 58000 (3), 59399 (2)"
   ],
   "sources_ok": 7,
   "sources": 7

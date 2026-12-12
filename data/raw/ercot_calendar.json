@@ -1,33 +1,15 @@
 {
- "fetched": "2026-12-10 22:40",
+ "fetched": "2026-12-11 22:28",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
-   "date": "2026-12-10",
-   "time": "1:00 PM",
-   "name": "BSWG Meeting - Webex Only",
-   "body": "Black Start Working Group",
-   "location": "(RESCHEDULED TO",
-   "url": "https://www.ercot.com/calendar/12102026-BSWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "time": "9:30 AM",
-   "name": "DWG Meeting - Webex Only",
-   "body": "Dynamics Working Group",
-   "location": "",
-   "url": "https://www.ercot.com/calendar/12102026-DWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "9:30 AM",
-   "name": "RMS Meeting - Webex Only",
-   "body": "Retail Market Subcommittee",
-   "location": "(CANCELLED) Friday, Dec 11, 2026",
-   "url": "https://www.ercot.com/calendar/12102026-RMS-Meeting-_-Webex",
-   "key": false
+   "name": "WMWG Meeting",
+   "body": "Wholesale Market Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12112026-WMWG-Meeting",
+   "key": true
   },
   {
    "date": "2026-12-11",
@@ -86,10 +68,10 @@
   {
    "date": "2026-12-15",
    "time": "1:00 PM",
-   "name": "Workshop 5a - CTP Planning focused",
-   "body": "Regional Planning Group",
+   "name": "PLWG Meeting",
+   "body": "Planning Working Group",
    "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12152026-Workshop-5a-_-CTP",
+   "url": "https://www.ercot.com/calendar/12152026-PLWG-Meeting",
    "key": false
   },
   {
@@ -111,30 +93,30 @@
    "key": false
   },
   {
-   "date": "2026-12-15",
-   "time": "9:30 AM",
-   "name": "PLWG Meeting",
-   "body": "Planning Working Group",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12152026-PLWG-Meeting",
-   "key": false
-  },
-  {
    "date": "2026-12-16",
    "time": "1:00 PM",
-   "name": "CFSG Meeting - Webex Only",
-   "body": "Credit Finance Sub Group",
-   "location": "(CANCELLED)",
-   "url": "https://www.ercot.com/calendar/12162026-CFSG-Meeting-_-Webex",
+   "name": "Future-Ready Identity and Access Management (IAM) and Market Participant Service Portal (MPSP) Workshop 2",
+   "body": "Performance, Disturbance, Compliance Working Group",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/12162026-Future_Ready-Identity-and-Access",
    "key": false
   },
   {
    "date": "2026-12-16",
    "time": "2:00 PM",
    "name": "Training for Large Load Portal - Webex Only",
-   "body": "Credit Finance Sub Group",
+   "body": "Performance, Disturbance, Compliance Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load",
+   "key": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "9:30 AM",
+   "name": "CFSG Meeting - Webex Only",
+   "body": "Credit Finance Sub Group",
+   "location": "(CANCELLED)",
+   "url": "https://www.ercot.com/calendar/12162026-CFSG-Meeting-_-Webex",
    "key": false
   },
   {
@@ -176,10 +158,10 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "IBRWG Meeting - Webex Only",
+   "name": "LLWG Meeting",
    "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12182026-IBRWG-Meeting-_-Webex",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
    "key": false
   },
   {
@@ -208,6 +190,15 @@
    "location": "ERCOT Austin and Webex",
    "url": "https://www.ercot.com/calendar/01072027-ROS-Meeting",
    "key": true
+  },
+  {
+   "date": "2027-01-08",
+   "time": "9:00 AM",
+   "name": "CIPWG Meeting - Webex Only",
+   "body": "Critical Infrastructure Protection Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01082027-CIPWG-Meeting-_-Webex",
+   "key": false
   }
  ]
 }
