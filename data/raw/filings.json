@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11 22:27",
+ "fetched": "2026-12-12 21:12",
  "projects": {
   "34677": {
    "control": "34677",
@@ -8873,6 +8873,14 @@
      "type": "LTRS",
      "description": "ERCOT’S DATA CENTER STATE AND COMMUNITY IMPACT REPORT",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=101"
+    },
+    {
+     "item": 102,
+     "date": "2026-12-12",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=102"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"

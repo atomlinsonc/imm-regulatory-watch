@@ -1,34 +1,7 @@
 {
- "fetched": "2026-12-11 22:28",
+ "fetched": "2026-12-12 21:13",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-11",
-   "time": "9:30 AM",
-   "name": "WMWG Meeting",
-   "body": "Wholesale Market Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12112026-WMWG-Meeting",
-   "key": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "9:30 AM",
-   "name": "BSWG Meeting",
-   "body": "Black Start Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12112026-BSWG-Meeting",
-   "key": false
-  },
-  {
-   "date": "2026-12-11",
-   "time": "9:30 AM",
-   "name": "RIWG Meeting - Webex Only",
-   "body": "Resource Integration Working Group",
-   "location": "(CANCELLED) Monday, Dec 14, 2026",
-   "url": "https://www.ercot.com/calendar/12112026-RIWG-Meeting-_-Webex",
-   "key": false
-  },
   {
    "date": "2026-12-14",
    "time": "10:00 AM",
@@ -54,6 +27,15 @@
    "body": "Texas Data Transport and MarkeTrak Systems Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/12142026-TDTMS-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2026-12-14",
+   "time": "9:30 AM",
+   "name": "TX SET/LP Meeting - Webex Only",
+   "body": "Texas Standard Electronic Transactions/Load Profiling Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12142026-TX-SET_LP-Meeting-_",
    "key": false
   },
   {
@@ -198,6 +180,24 @@
    "body": "Critical Infrastructure Protection Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01082027-CIPWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-11",
+   "time": "1:00 PM",
+   "name": "DSWG Meeting - Webex Only",
+   "body": "Demand Side Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01112027-DSWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-11",
+   "time": "9:30 AM",
+   "name": "Batch 1+ and Comprehensive Transmission Planning Workshop #6",
+   "body": "Critical Infrastructure Protection Working Group",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/01112027-Batch-1_-and-Comprehensive",
    "key": false
   }
  ]
