@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12 21:13",
+ "fetched": "2026-12-13 20:38",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -199,6 +199,15 @@
    "location": "ERCOT Austin and Webex",
    "url": "https://www.ercot.com/calendar/01112027-Batch-1_-and-Comprehensive",
    "key": false
+  },
+  {
+   "date": "2027-01-12",
+   "time": "9:30 AM",
+   "name": "PRS Meeting",
+   "body": "Protocol Revisions Subcommittee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/01122027-PRS-Meeting",
+   "key": true
   }
  ]
 }
