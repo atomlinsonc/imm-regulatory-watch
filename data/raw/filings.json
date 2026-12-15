@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13 20:37",
+ "fetched": "2026-12-15 02:53",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4138,6 +4138,22 @@
      "type": "PL",
      "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S REPORT ON THE 2026 “4CP” COINCIDENT PEAK LOAD IN THE ERCOT REGION",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=317"
+    },
+    {
+     "item": 318,
+     "date": "2026-12-14",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ERCOT’S REPORT ON DIRECT CURRENT TIE (DC TIE) ENERGY IMPORTS AND EXPORTS (DECEMBER 2026)",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=318"
+    },
+    {
+     "item": 319,
+     "date": "2026-12-14",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S RECOMMENDATIONS FOR PERIODICITY OF GOVERNING BOARD MEETINGS IN 2027",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=319"
     }
    ],
    "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS"
@@ -4785,6 +4801,22 @@
      "type": "COM",
      "description": "ANTORA COMMENTS ON THE RECOMMENDED ADOPTION ORDER",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=80"
+    },
+    {
+     "item": 81,
+     "date": "2026-12-14",
+     "party": "HUNT ENERGY NETWORK L.L.C.",
+     "type": "COM",
+     "description": "Comments of Hunt Energy Network LLC.",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=81"
+    },
+    {
+     "item": 82,
+     "date": "2026-12-14",
+     "party": "TEXAS ADVANCED ENERGY BUSINESS ALLIANCE",
+     "type": "COM",
+     "description": "COMMENTS OF TEXAS ADVANCED ENERGY BUSINESS ALLIANCE IN RESPONSE TO COMMISSION STAFF'S RECOMMENDED FOR ADOPTION",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=82"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -8881,6 +8913,22 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=102"
+    },
+    {
+     "item": 103,
+     "date": "2026-12-14",
+     "party": "OctoFreeze Cooling Solutions",
+     "type": "COM",
+     "description": "OCTOFREEZE COOLING SOLUTIONS' SUPPLEMENTAL COMMENTS ON ERCOT'S DECEMBER 10 BATCH ZERO AND IMPACT REPORTS",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=103"
+    },
+    {
+     "item": 104,
+     "date": "2026-12-14",
+     "party": "OctoFreeze Cooling Solutions",
+     "type": "COM",
+     "description": "OCTOFREEZE COOLING SOLUTIONS' COMMENTS IN RESPONSE TO ITEM 102 AND COMMUNITY PROTECTION STANDARDS",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=104"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"

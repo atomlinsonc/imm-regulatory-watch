@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13 20:38",
+ "fetched": "2026-12-15 02:54",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1036,14 +1036,20 @@
    "id": "NPRR1351",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1351",
    "title": "Revisions to Section 23 Forms for the Market Participant Service Portal (MPSP)",
-   "next_group": "PRS",
-   "next_step": "Impact Analysis Consideration",
+   "next_group": "TAC",
+   "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-09-29",
    "sponsor": "ERCOT",
    "urgent": "No",
-   "description": "This Nodal Protocol Revision Request (NPRR) continues the automation of outdated email-based form submissions by Market Participants to ERCOT, facilitating streamlined digital processing of these submissions via the Market Participant Service Portal (MPSP). These previously emailed forms will now be entered by MPs directly into the new portal. The forms themselves will remain in the Protocols so that stakeholders can see a visual of the information they will be prompted to enter into the portal and make revisions to the forms as needed.",
+   "description": "This Nodal Protocol Revision Request (NPRR) continues the automation of outdated email-based form submissions by Market Participants to ERCOT, facilitating streamlined digital processing of these submissions via the Market Participant Service Portal (MPSP). These previously emailed forms will now be entered by MPs directly into the new portal. The forms themselves will remain in the Protocols so that stakeholders can see a visual of the information they will be prompted to enter into the portal and make revisions to the forms as needed. The NPRR also adds language Section 23, Form F, Qualified Scheduling Entity (QSE) Agency Agreement, to align the termination notice for QSEs representing resources with the applicable network-model change timeline. This NPRR also permits each Market Participant to designate one primary Authorized Representative (AR) and up to four optional Backup Authorized Representatives (Backup ARs). It also permits one primary User Security Administrator (USA) and up to four optional Backup User Security Administrators (“Backup USAs”) for each applicable ERCOT functional registration. The Market Participant determines when a Backup USA acts in place of the USA, and ERCOT is not required to verify that the USA failed or was unable to perform before accepting an action by a designated Backup USA. The revisions update the related registration, change-of-information, and Market Information System (MIS) access audit provisions and forms, including both boxed and unboxed language where applicable. Each individual must use separate credentials and an individual email address.",
    "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    },
     {
      "date": "2026-11-11",
      "body": "PRS",
@@ -1057,9 +1063,19 @@
      "next": "Impact Analysis Consideration"
     }
    ],
-   "document_count": 9,
+   "document_count": 11,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1351NPRR-10 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/14/1351NPRR-10-PRS-Ballot-120926.xls",
+     "posted": "2026-12-14"
+    },
+    {
+     "name": "1351NPRR-11 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/14/1351NPRR-11-PRS-Report-120926.docx",
+     "posted": "2026-12-14"
+    },
     {
      "name": "1351NPRR-09 ERCOT Comments 120226",
      "url": "https://www.ercot.com/files/docs/2026/12/02/1351NPRR-09-ERCOT-Comments-120226.docx",
@@ -1069,16 +1085,6 @@
      "name": "1351NPRR-08 Vistra Comments 112026",
      "url": "https://www.ercot.com/files/docs/2026/11/20/1351NPRR-08-Vistra-Comments-112026.docx",
      "posted": "2026-11-20"
-    },
-    {
-     "name": "1351NPRR-06 PRS Ballot 111126",
-     "url": "https://www.ercot.com/files/docs/2026/11/16/1351NPRR-06-PRS-Ballot-111126.xls",
-     "posted": "2026-11-16"
-    },
-    {
-     "name": "1351NPRR-07 PRS Report 111126",
-     "url": "https://www.ercot.com/files/docs/2026/11/16/1351NPRR-07-PRS-Report-111126.docx",
-     "posted": "2026-11-16"
     }
    ]
   },
@@ -1301,17 +1307,34 @@
    "id": "NPRR1357",
    "url": "https://www.ercot.com/mktrules/issues/NPRR1357",
    "title": "As-Built GREDP Language for IRRs",
-   "next_group": "PRS",
-   "next_step": "Language Consideration",
+   "next_group": "TAC",
+   "next_step": "Revision Request Consideration",
    "status": "Pending",
    "posted": "2026-12-01",
    "sponsor": "ERCOT",
-   "urgent": "Pending",
+   "urgent": "Yes",
    "description": "This NPRR clarifies which five-minute clock intervals are eligible for GREDP scoring of IRRs and IRR Groups. Specifically, the NPRR revises paragraph (7) of Section 8.1.1.4.1 so that an interval is eligible for GREDP scoring of an IRR or IRR Group only when the Resource, or a member IRR, is receiving the flag described in paragraph (1)(d) of Section 6.5.7.4, Base Points, and the Base Point is two MW or more below the HSL used by SCED, whether or not a not-to-exceed instruction is in effect. The current language makes an interval eligible for GREDP scoring whenever an IRR receives a not-to-exceed instruction, regardless of the difference between Base Point and HSL. This NPRR removes the specific not-to-exceed condition and clarifies the language so that the two MW criteria apply to all curtailment intervals.",
-   "actions": [],
-   "document_count": 2,
+   "actions": [
+    {
+     "date": "2026-12-09",
+     "body": "PRS",
+     "action": "Recommended for Approval",
+     "next": "Revision Request Consideration"
+    }
+   ],
+   "document_count": 4,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1357NPRR-03 PRS Ballot 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/14/1357NPRR-03-PRS-Ballot-120926.xls",
+     "posted": "2026-12-14"
+    },
+    {
+     "name": "1357NPRR-04 PRS Report 120926",
+     "url": "https://www.ercot.com/files/docs/2026/12/14/1357NPRR-04-PRS-Report-120926.docx",
+     "posted": "2026-12-14"
+    },
     {
      "name": "1357NPRR-01 As-Built GREDP Language for IRRs 120126",
      "url": "https://www.ercot.com/files/docs/2026/12/01/1357NPRR-01-As-Built-GREDP-Language-for-IRRs-120126.docx",

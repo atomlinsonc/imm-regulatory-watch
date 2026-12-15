@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-13 20:38",
- "since": "2026-10-29",
- "dockets_checked": 24,
+ "fetched": "2026-12-15 02:54",
+ "since": "2026-10-31",
+ "dockets_checked": 23,
  "memos": [
   {
    "item": 104,
@@ -182,16 +182,6 @@
    "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59981&itemNumber=72",
    "control": "59981",
    "style": "APPLICATION OF CENTERPOINT ENERGY HOUSTON ELECTRIC, LLC TO AMEND ITS DISTRIBUTION COST RECOVERY FACTOR"
-  },
-  {
-   "item": 84,
-   "date": "2026-10-29",
-   "party": "PUC OPDM",
-   "type": "PRJ",
-   "description": "COMMISSIONER HJALTMAN RECUSAL MEMORANDUM",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=52761&itemNumber=84",
-   "control": "52761",
-   "style": "STATEMENTS REGARDING INTERNAL MANAGEMENT OF THE PUBLIC UTILITY COMMISSION"
   }
  ]
 }

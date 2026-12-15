@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-13 20:38",
- "since": "2026-09-14",
- "documents_scanned": 132,
+ "fetched": "2026-12-15 02:54",
+ "since": "2026-09-16",
+ "documents_scanned": 138,
  "mentions": [
   {
    "item": 164,
@@ -208,6 +208,24 @@
     {
      "page": 64,
      "text": "The IMM identified two concerns with the original construction."
+    }
+   ]
+  },
+  {
+   "item": 319,
+   "date": "2026-12-14",
+   "party": "ERCOT",
+   "type": "PRJ",
+   "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S RECOMMENDATIONS FOR PERIODICITY OF GOVERNING BOARD MEETINGS IN 2027",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=319",
+   "control": "55999",
+   "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS",
+   "mention_count": 1,
+   "pages": 6,
+   "snippets": [
+    {
+     "page": 5,
+     "text": "5 0 Finance and Audit 5 0 Human Resources and Governance 5 0 Technology and Security 5 0 CAISO Board ofDirectors 7 0 Audit Committee 5 1 Market Surveillance Committee As needed (6 0 held) Western Energy Imbalance Market (WEM) 7 1 Governing Body Department of Market Monitoring Oversight 7 0 ISO-NE Board ofDirectors 7 0 Audit and Finance 5 0 Compensation and Human Resources 6 0 Markets 6 0 Nominating and Governance 7 0 System Planning and Reliability 5 0 Information Technology and Cyber Security 6 0 MISO Board ofDirectors 4 1 Audit and Finance 5 0 Corporate Governance and Strategic Planni"
     }
    ]
   },
