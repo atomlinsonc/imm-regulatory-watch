@@ -1,8 +1,18 @@
 {
- "fetched": "2026-12-15 23:11",
- "since": "2026-10-31",
- "dockets_checked": 23,
+ "fetched": "2026-12-16 14:25",
+ "since": "2026-11-01",
+ "dockets_checked": 24,
  "memos": [
+  {
+   "item": 63,
+   "date": "2026-12-16",
+   "party": "PUC OPDM",
+   "type": "PL",
+   "description": "CHAIRMAN THOMAS GLEESON MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59710&itemNumber=63",
+   "control": "59710",
+   "style": "APPLICATION OF ENTERGY TEXAS, INC. TO ADJUST ITS ENERGY EFFICIENCY COST RECOVERY FACTOR"
+  },
   {
    "item": 104,
    "date": "2026-12-10",

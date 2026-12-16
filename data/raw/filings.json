@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15 23:11",
+ "fetched": "2026-12-16 14:24",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4857,6 +4857,22 @@
      "type": "COM",
      "description": "Additional Comments of MyPowerNegotiator on Project 58000",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=84"
+    },
+    {
+     "item": 85,
+     "date": "2026-12-16",
+     "party": "Texas Energy and Climate Caucus",
+     "type": "LTRS",
+     "description": "Letter from the Texas Energy & Climate Caucus regarding 12CP implementation.",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=85"
+    },
+    {
+     "item": 86,
+     "date": "2026-12-16",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=86"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -8985,6 +9001,14 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=106"
+    },
+    {
+     "item": 107,
+     "date": "2026-12-16",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=107"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"

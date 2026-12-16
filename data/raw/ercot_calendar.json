@@ -1,25 +1,7 @@
 {
- "fetched": "2026-12-15 23:12",
+ "fetched": "2026-12-16 14:25",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-15",
-   "time": "1:00 PM",
-   "name": "NDSWG Meeting - Webex Only",
-   "body": "Network Data Support Working Group",
-   "location": "(CANCELLED)",
-   "url": "https://www.ercot.com/calendar/12152026-NDSWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-15",
-   "time": "9:30 AM",
-   "name": "RPG Meeting",
-   "body": "Regional Planning Group",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12152026-RPG-Meeting",
-   "key": false
-  },
   {
    "date": "2026-12-16",
    "time": "1:00 PM",
@@ -86,10 +68,10 @@
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
-   "name": "LLWG Meeting",
+   "name": "IBRWG Meeting - Webex Only",
    "body": "IBRWG Inverter-Based Resource Working Group",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/12182026-IBRWG-Meeting-_-Webex",
    "key": false
   },
   {
@@ -189,6 +171,15 @@
    "body": "Regional Planning Group",
    "location": "ERCOT Austin and Webex",
    "url": "https://www.ercot.com/calendar/01142027-RPG-Meeting",
+   "key": false
+  },
+  {
+   "date": "2027-01-15",
+   "time": "9:30 AM",
+   "name": "CFSG Meeting - Webex Only",
+   "body": "Credit Finance Sub Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01152027-CFSG-Meeting-_-Webex",
    "key": false
   }
  ]
