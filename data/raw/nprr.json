@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15 02:54",
+ "fetched": "2026-12-15 23:12",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1190,9 +1190,14 @@
      "next": "PRS for consideration"
     }
    ],
-   "document_count": 5,
+   "document_count": 6,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1354NPRR-06 Vistra Comments 121526",
+     "url": "https://www.ercot.com/files/docs/2026/12/15/1354NPRR-06-Vistra-Comments-121526.docx",
+     "posted": "2026-12-15"
+    },
     {
      "name": "1354NPRR-05 Vistra Comments 121026",
      "url": "https://www.ercot.com/files/docs/2026/12/10/1354NPRR-05-Vistra-Comments-121026.docx",
@@ -1207,11 +1212,6 @@
      "name": "1354NPRR-04 PRS Report 120926",
      "url": "https://www.ercot.com/files/docs/2026/12/09/1354NPRR-04-PRS-Report-120926.docx",
      "posted": "2026-12-09"
-    },
-    {
-     "name": "1354NPRR-01 General Improvements to the Firm Fuel Supply Service 112426",
-     "url": "https://www.ercot.com/files/docs/2026/11/24/1354NPRR-01-General-Improvements-to-the-Firm-Fuel-Supply-Service-112426.docx",
-     "posted": "2026-11-24"
     }
    ]
   },

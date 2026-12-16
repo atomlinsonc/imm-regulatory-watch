@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15 02:53",
+ "fetched": "2026-12-15 23:11",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4154,6 +4154,30 @@
      "type": "PRJ",
      "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S RECOMMENDATIONS FOR PERIODICITY OF GOVERNING BOARD MEETINGS IN 2027",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=319"
+    },
+    {
+     "item": 320,
+     "date": "2026-12-15",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ERCOT’S REPORT CONCERNING COMPLIANCE WITH WINTER WEATHER PREPAREDNESS DECLARATION REQUIREMENTS",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=320"
+    },
+    {
+     "item": 321,
+     "date": "2026-12-15",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ERCOT’S 2026 REPORT CONCERNING MARKET PARTICIPANT NON-COMPLIANCE WITH MIS ACCESS ANNUAL AUDIT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=321"
+    },
+    {
+     "item": 322,
+     "date": "2026-12-15",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC. 2026 ANNUAL CONFLICTS OF INTEREST REPORT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=322"
     }
    ],
    "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS"
@@ -4817,6 +4841,22 @@
      "type": "COM",
      "description": "COMMENTS OF TEXAS ADVANCED ENERGY BUSINESS ALLIANCE IN RESPONSE TO COMMISSION STAFF'S RECOMMENDED FOR ADOPTION",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=82"
+    },
+    {
+     "item": 83,
+     "date": "2026-12-15",
+     "party": "BASE POWER COMPANY",
+     "type": "COM",
+     "description": "COMMENTS OF BASE POWER COMPANY",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=83"
+    },
+    {
+     "item": 84,
+     "date": "2026-12-15",
+     "party": "MyPowerMarket Inc. d/b/a MyPowerNegotiator",
+     "type": "COM",
+     "description": "Additional Comments of MyPowerNegotiator on Project 58000",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=84"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -8929,6 +8969,22 @@
      "type": "COM",
      "description": "OCTOFREEZE COOLING SOLUTIONS' COMMENTS IN RESPONSE TO ITEM 102 AND COMMUNITY PROTECTION STANDARDS",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=104"
+    },
+    {
+     "item": 105,
+     "date": "2026-12-15",
+     "party": "ERCOT",
+     "type": "LTRS",
+     "description": "PRESENTATION ON ERCOT DATA CENTER STATE AND COMMUNITY IMPACT REPORT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=105"
+    },
+    {
+     "item": 106,
+     "date": "2026-12-15",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=106"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"

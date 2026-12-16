@@ -1,22 +1,13 @@
 {
- "fetched": "2026-12-15 02:54",
+ "fetched": "2026-12-15 23:12",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
    "date": "2026-12-15",
    "time": "1:00 PM",
-   "name": "PLWG Meeting",
-   "body": "Planning Working Group",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/12152026-PLWG-Meeting",
-   "key": false
-  },
-  {
-   "date": "2026-12-15",
-   "time": "9:30 AM",
    "name": "NDSWG Meeting - Webex Only",
    "body": "Network Data Support Working Group",
-   "location": "Webex",
+   "location": "(CANCELLED)",
    "url": "https://www.ercot.com/calendar/12152026-NDSWG-Meeting-_-Webex",
    "key": false
   },
@@ -167,17 +158,8 @@
   {
    "date": "2027-01-13",
    "time": "9:30 AM",
-   "name": "RMS Meeting",
-   "body": "Retail Market Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/01132027-RMS-Meeting",
-   "key": false
-  },
-  {
-   "date": "2027-01-13",
-   "time": "9:30 AM",
    "name": "SB6 Large Load Curtailment Workshop #3",
-   "body": "Retail Market Subcommittee",
+   "body": "Protocol Revisions Subcommittee",
    "location": "ERCOT Austin and Webex",
    "url": "https://www.ercot.com/calendar/01132027-SB6-Large-Load-Curtailment",
    "key": false
