@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16 14:24",
+ "fetched": "2026-12-17 11:18",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4873,6 +4873,22 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=86"
+    },
+    {
+     "item": 87,
+     "date": "2026-12-16",
+     "party": "PUC RULES & PROJECTS",
+     "type": "PRJ",
+     "description": "Staff Memo with Proposed Redline Changes",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=87"
+    },
+    {
+     "item": 88,
+     "date": "2026-12-16",
+     "party": "PUC OPDM",
+     "type": "PRJ",
+     "description": "CHAIRMAN THOMAS GLEESON MEMORANDUM",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=88"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -9009,6 +9025,22 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=107"
+    },
+    {
+     "item": 108,
+     "date": "2026-12-16",
+     "party": "ERCOT",
+     "type": "LTRS",
+     "description": "PRESENTATION ON ERCOT BATCH ZERO ELIGIBILITY VERIFICATION AND AUDIT REPORT AND OTHER BATCH ZERO UPDATES",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=108"
+    },
+    {
+     "item": 109,
+     "date": "2026-12-16",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=109"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"

@@ -1,13 +1,23 @@
 {
- "fetched": "2026-12-16 14:24",
+ "fetched": "2026-12-17 11:18",
  "source": "https://www.puc.texas.gov/agency/calendar/openmeetings/",
  "meetings": [
   {
    "date": "2026-12-17",
    "agenda_url": "https://ftp.puc.texas.gov/public/puct-info/agency/om/121726Final.pdf",
    "video_url": "https://www.adminmonitor.com/tx/puct/open_meeting/20261217/",
-   "consent": [],
-   "not_taken_up": [],
+   "consent": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    11
+   ],
+   "not_taken_up": [
+    5,
+    8
+   ],
    "items": [
     {
      "num": 1,

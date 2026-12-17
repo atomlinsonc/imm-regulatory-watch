@@ -1,8 +1,18 @@
 {
- "fetched": "2026-12-16 14:25",
- "since": "2026-11-01",
- "dockets_checked": 24,
+ "fetched": "2026-12-17 11:19",
+ "since": "2026-11-02",
+ "dockets_checked": 25,
  "memos": [
+  {
+   "item": 88,
+   "date": "2026-12-16",
+   "party": "PUC OPDM",
+   "type": "PRJ",
+   "description": "CHAIRMAN THOMAS GLEESON MEMORANDUM",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=88",
+   "control": "58000",
+   "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
+  },
   {
    "item": 63,
    "date": "2026-12-16",
