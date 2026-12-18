@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17 11:18",
+ "fetched": "2026-12-18 10:53",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4178,6 +4178,30 @@
      "type": "PRJ",
      "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC. 2026 ANNUAL CONFLICTS OF INTEREST REPORT",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=322"
+    },
+    {
+     "item": 323,
+     "date": "2026-12-17",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S NOTICE OF ENDORSEMENT OF ONE TIER 1 TRANSMISSION PROJECT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=323"
+    },
+    {
+     "item": 324,
+     "date": "2026-12-17",
+     "party": "ERCOT",
+     "type": "PRJ",
+     "description": "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.’S NOTICE OF ENDORSEMENT OF A TIER 2 TRANSMISSION PROJECT",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=324"
+    },
+    {
+     "item": 325,
+     "date": "2026-12-17",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "ORDER GRANTING GOOD CAUSE EXCEPTIONS",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=325"
     }
    ],
    "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS"
@@ -4889,6 +4913,22 @@
      "type": "PRJ",
      "description": "CHAIRMAN THOMAS GLEESON MEMORANDUM",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=88"
+    },
+    {
+     "item": 89,
+     "date": "2026-12-17",
+     "party": "PUC OPDM",
+     "type": "PL",
+     "description": "ORDER ADOPTING AMENDMENTS TO 16 TAC §25.192 AND §25.193; AND NEW §25.252",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=89"
+    },
+    {
+     "item": 90,
+     "date": "2026-12-17",
+     "party": "RULES & PROJECTS",
+     "type": "PRJ",
+     "description": "Texas Register Acknowledgement of Receipt - Effective 01.06.2027",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=90"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"

@@ -1,34 +1,7 @@
 {
- "fetched": "2026-12-17 11:19",
+ "fetched": "2026-12-18 10:54",
  "source": "https://www.ercot.com/calendar",
  "events": [
-  {
-   "date": "2026-12-17",
-   "time": "1:00 PM",
-   "name": "LLWG Meeting",
-   "body": "Large Load Working Group",
-   "location": "(RESCHEDULED TO",
-   "url": "https://www.ercot.com/calendar/12172026-LLWG-Meeting",
-   "key": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "2:00 PM",
-   "name": "TWG Meeting - Webex Only",
-   "body": "Technology Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/12172026-TWG-Meeting-_-Webex",
-   "key": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "9:30 AM",
-   "name": "PUCT Meeting",
-   "body": "The Public Utility Commission of Texas",
-   "location": "Public Utility Commission of Texas: William B. Travis Building (Austin, TX) and Webex",
-   "url": "https://www.ercot.com/calendar/12172026-PUCT-Meeting",
-   "key": true
-  },
   {
    "date": "2026-12-18",
    "time": "9:30 AM",
@@ -59,11 +32,11 @@
   {
    "date": "2027-01-06",
    "time": "9:30 AM",
-   "name": "SSWG Meeting - Webex Only",
-   "body": "Steady State Working Group",
-   "location": "Webex",
-   "url": "https://www.ercot.com/calendar/01062027-SSWG-Meeting-_-Webex",
-   "key": false
+   "name": "WMS Meeting",
+   "body": "Wholesale Market Subcommittee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/01062027-WMS-Meeting",
+   "key": true
   },
   {
    "date": "2027-01-07",
