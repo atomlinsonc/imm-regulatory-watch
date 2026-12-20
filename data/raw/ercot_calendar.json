@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19 10:02",
+ "fetched": "2026-12-20 10:18",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -109,6 +109,24 @@
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01152027-CFSG-Meeting-_-Webex",
    "key": false
+  },
+  {
+   "date": "2027-01-18",
+   "time": "9:30 AM",
+   "name": "ERCOT observed holiday as defined by Protocol Section 2",
+   "body": "Credit Finance Sub Group",
+   "location": "",
+   "url": "https://www.ercot.com/calendar/01182027-ERCOT-observed-holiday-as",
+   "key": false
+  },
+  {
+   "date": "2027-01-19",
+   "time": "10:00 AM",
+   "name": "CMWG Meeting - Webex Only",
+   "body": "Congestion Management Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01192027-CMWG-Meeting-_-Webex",
+   "key": true
   }
  ]
 }

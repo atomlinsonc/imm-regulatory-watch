@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19 10:01",
+ "fetched": "2026-12-20 10:17",
  "projects": {
   "34677": {
    "control": "34677",
@@ -4202,6 +4202,14 @@
      "type": "PL",
      "description": "ORDER GRANTING GOOD CAUSE EXCEPTIONS",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=325"
+    },
+    {
+     "item": 326,
+     "date": "2026-12-19",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=55999&itemNumber=326"
     }
    ],
    "style": "REPORTS OF THE ELECTRIC RELIABILITY COUNCIL OF TEXAS"
@@ -4929,6 +4937,14 @@
      "type": "PRJ",
      "description": "Texas Register Acknowledgement of Receipt - Effective 01.06.2027",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=90"
+    },
+    {
+     "item": 91,
+     "date": "2026-12-19",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=91"
     }
    ],
    "style": "Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region"
@@ -9081,6 +9097,14 @@
      "type": "PC",
      "description": "Public comment",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=109"
+    },
+    {
+     "item": 110,
+     "date": "2026-12-19",
+     "party": "Member of the public",
+     "type": "PC",
+     "description": "Public comment",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=110"
     }
    ],
    "style": "Review of ERCOT's Interconnection Process for Large Loads"
