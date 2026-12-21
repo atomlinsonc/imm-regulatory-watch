@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20 10:18",
+ "fetched": "2026-12-21 14:25",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -127,6 +127,24 @@
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01192027-CMWG-Meeting-_-Webex",
    "key": true
+  },
+  {
+   "date": "2027-01-20",
+   "time": "9:30 AM",
+   "name": "TAC Meeting",
+   "body": "Technical Advisory Committee",
+   "location": "ERCOT Austin and Webex",
+   "url": "https://www.ercot.com/calendar/01202027-TAC-Meeting",
+   "key": true
+  },
+  {
+   "date": "2027-01-20",
+   "time": "9:30 AM",
+   "name": "Intro to MOD Training - Webex Only",
+   "body": "Steady State Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01202027-Intro-to-MOD-Training",
+   "key": false
   }
  ]
 }

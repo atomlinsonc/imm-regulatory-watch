@@ -1,46 +1,8 @@
 {
- "fetched": "2026-12-20 10:18",
- "since": "2026-09-21",
- "documents_scanned": 135,
+ "fetched": "2026-12-21 14:25",
+ "since": "2026-09-22",
+ "documents_scanned": 131,
  "mentions": [
-  {
-   "item": 164,
-   "date": "2026-09-21",
-   "party": "ERCOT",
-   "type": "PL",
-   "description": "NOTICE OF RECOMMENDED APPROVAL OF REVISION REQUESTS BY ERCOT BOARD OF DIRECTORS",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=164",
-   "control": "54445",
-   "style": "Review of Protocols Adopted by the Independent Organization",
-   "mention_count": 45,
-   "pages": 623,
-   "snippets": [
-    {
-     "page": 10,
-     "text": "Independent Market Monitor Opinion IMM supports NPRR1214."
-    },
-    {
-     "page": 10,
-     "text": "(See 6/22/26 IMM comments) 1214NPRR-33 Board Report 091526 Page 6 of 148 PUBLIC"
-    },
-    {
-     "page": 12,
-     "text": "oard Report WMS 030625 Endorsed NPRR1214 as amended by the 1/28/25 ERCOT comments ERCOT 033125 Vitol 052826 ERCOT 052926 ERCOT 060526 IMM 062226 Proposed an alternative schedule for completion of the Impact Analysis for NPRR1214 prior to the May 14, 2025 PRS meeting Expressed support for NPRR1214 Proposed extensive revisions to NPRR1214 to streamline Protocol language while maintaining the original intent of NPRR1214 Proposed additional clarifying edits"
-    },
-    {
-     "page": 92,
-     "text": "ERCOT shall provide the summary to Market Participants on the MIS Secure Area and to the Independent Market Monitor (IMM)."
-    },
-    {
-     "page": 158,
-     "text": "Independent Market Monitor Opinion IMM has no opinion on NPRR1286."
-    },
-    {
-     "page": 166,
-     "text": "Independent Market Monitor Opinion IMM supports NPRR1292."
-    }
-   ]
-  },
   {
    "item": 165,
    "date": "2026-10-29",
