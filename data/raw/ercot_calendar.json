@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21 14:25",
+ "fetched": "2026-12-22 12:12",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -14,11 +14,11 @@
   {
    "date": "2027-01-06",
    "time": "9:30 AM",
-   "name": "WMS Meeting",
-   "body": "Wholesale Market Subcommittee",
-   "location": "ERCOT Austin and Webex",
-   "url": "https://www.ercot.com/calendar/01062027-WMS-Meeting",
-   "key": true
+   "name": "SSWG Meeting - Webex Only",
+   "body": "Steady State Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01062027-SSWG-Meeting-_-Webex",
+   "key": false
   },
   {
    "date": "2027-01-07",
@@ -144,6 +144,33 @@
    "body": "Steady State Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01202027-Intro-to-MOD-Training",
+   "key": false
+  },
+  {
+   "date": "2027-01-20",
+   "time": "9:30 AM",
+   "name": "PDCWG Meeting - Webex Only",
+   "body": "Performance, Disturbance, Compliance Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01202027-PDCWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "2:00 PM",
+   "name": "TWG Meeting - Webex Only",
+   "body": "Technology Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01212027-TWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "9:30 AM",
+   "name": "OWG Meeting - Webex Only",
+   "body": "Operations Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01212027-OWG-Meeting-_-Webex",
    "key": false
   }
  ]

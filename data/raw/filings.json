@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21 14:24",
+ "fetched": "2026-12-22 12:11",
  "projects": {
   "34677": {
    "control": "34677",
@@ -1595,6 +1595,14 @@
      "type": "PL",
      "description": "NOTICE OF RECOMMENDED APPROVAL OF REVISION REQUESTS BY ERCOT BOARD OF DIRECTORS",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=170"
+    },
+    {
+     "item": 171,
+     "date": "2026-12-22",
+     "party": "Wattness, Inc.",
+     "type": "COM",
+     "description": "Comments of Wattness, Inc. on NPRR1340 and NOGRR288",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=171"
     }
    ],
    "style": "Review of Protocols Adopted by the Independent Organization"

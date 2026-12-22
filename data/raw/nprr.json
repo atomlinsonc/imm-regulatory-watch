@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21 14:25",
+ "fetched": "2026-12-22 12:12",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -654,9 +654,14 @@
      "next": "PRS for consideration"
     }
    ],
-   "document_count": 30,
+   "document_count": 31,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1340NPRR-31 Wattness Comments 122226",
+     "url": "https://www.ercot.com/files/docs/2026/12/22/1340NPRR-31-Wattness-Comments-122226.docx",
+     "posted": "2026-12-22"
+    },
     {
      "name": "1340NPRR-30 Board Report 120826",
      "url": "https://www.ercot.com/files/docs/2026/12/09/1340NPRR-30-Board-Report-120826.docx",
@@ -671,11 +676,6 @@
      "name": "1340NPRR-29 TAC Report 111826",
      "url": "https://www.ercot.com/files/docs/2026/11/20/1340NPRR-29-TAC-Report-111826.docx",
      "posted": "2026-11-20"
-    },
-    {
-     "name": "1340NPRR-26 PRS Ballot 111126",
-     "url": "https://www.ercot.com/files/docs/2026/11/12/1340NPRR-26-PRS-Ballot-111126.xls",
-     "posted": "2026-11-12"
     }
    ]
   },
@@ -1190,9 +1190,14 @@
      "next": "PRS for consideration"
     }
    ],
-   "document_count": 6,
+   "document_count": 7,
    "imm_documents": [],
    "latest_documents": [
+    {
+     "name": "1354NPRR-07 ERCOT Comments 122126",
+     "url": "https://www.ercot.com/files/docs/2026/12/21/1354NPRR-07-ERCOT-Comments-122126.docx",
+     "posted": "2026-12-21"
+    },
     {
      "name": "1354NPRR-06 Vistra Comments 121526",
      "url": "https://www.ercot.com/files/docs/2026/12/15/1354NPRR-06-Vistra-Comments-121526.docx",
@@ -1206,11 +1211,6 @@
     {
      "name": "1354NPRR-03 PRS Ballot 120926",
      "url": "https://www.ercot.com/files/docs/2026/12/09/1354NPRR-03-PRS-Ballot-120926.xls",
-     "posted": "2026-12-09"
-    },
-    {
-     "name": "1354NPRR-04 PRS Report 120926",
-     "url": "https://www.ercot.com/files/docs/2026/12/09/1354NPRR-04-PRS-Report-120926.docx",
      "posted": "2026-12-09"
     }
    ]

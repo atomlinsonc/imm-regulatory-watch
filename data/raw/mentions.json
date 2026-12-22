@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-21 14:25",
- "since": "2026-09-22",
- "documents_scanned": 131,
+ "fetched": "2026-12-22 12:12",
+ "since": "2026-09-23",
+ "documents_scanned": 132,
  "mentions": [
   {
    "item": 165,
@@ -140,6 +140,24 @@
     {
      "page": 39,
      "text": "tional misconduct, including but not limited to liability for any financial loss, loss of economic advantage, opportunity cost, or actual, direct, indirect, or consequential damages of any kind resulting from or attributable to any such act or omission of the IMM, as long as such act or omission arose from or is related to matters within the scope of the IMM' s authority arising under or relating to PURA §39.1515 and P.U.C St-JBST."
+    }
+   ]
+  },
+  {
+   "item": 171,
+   "date": "2026-12-22",
+   "party": "Wattness, Inc.",
+   "type": "COM",
+   "description": "Comments of Wattness, Inc. on NPRR1340 and NOGRR288",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=171",
+   "control": "54445",
+   "style": "Review of Protocols Adopted by the Independent Organization",
+   "mention_count": 1,
+   "pages": 7,
+   "snippets": [
+    {
+     "page": 3,
+     "text": "NPRR1340 at between $50,000 and $70,000, and its Impact Analysis states that the one-to-two-month project \"can be incorporated into the NPRR1309 project with no impact to that project's 20-30 month duration.\" ERCOT supports approval ofboth revisions, and the Independent Market Monitor supports NPRR1340."
     }
    ]
   },
