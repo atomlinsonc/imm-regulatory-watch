@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-23 12:08",
- "since": "2026-09-24",
- "documents_scanned": 132,
+ "fetched": "2026-12-24 11:55",
+ "since": "2026-09-25",
+ "documents_scanned": 133,
  "mentions": [
   {
    "item": 165,
@@ -426,6 +426,44 @@
     {
      "page": 65,
      "text": "ge HSL of gas-fired generators MW 46,458 46,176 45,754 MW of FFSS cleared MW 3,320 4,195 4,250 MW of gas-fired generators with FFSS cost allocation MW 43,138 41,981 41,504 Allocated FFSS costs $/MW-year 682 1,010 1,090 In terms of costs of providing FFSS, the Independent Market Monitor (IMM) for the ERCOT Region stated that the purpose of FFSS is to \"incentivize fuel storage inventories\" and that resources require FFSS payments to \"procure and maintain infrastructure to store large volumes of fuel oil\".33 The Team noticed that in 2023-24 and 2024-25, the total FFSS procurement cost (before subtracti"
+    }
+   ]
+  },
+  {
+   "item": 45,
+   "date": "2026-12-23",
+   "party": "HGP INTELLIGENT ENERGY",
+   "type": "COM",
+   "description": "COMMENTS OF HGP INTELLIGENT ENERGY ON ERCOT’S 2026 COST OF NEW ENTRY STUDY",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58777&itemNumber=45",
+   "control": "58777",
+   "style": "Triennial Reliability Assessment for the ERCOT Region under §25.508",
+   "mention_count": 19,
+   "pages": 25,
+   "snippets": [
+    {
+     "page": 7,
+     "text": "The Independent Market Monitor (IMM) uses real-time prices and its own ancillary service method, and it reports lower values."
+    },
+    {
+     "page": 7,
+     "text": "Its 2024 report assumed a less efficient turbine, which lowers its values, and left out start-up costs, which raises them.11 For 2025 it reports about 11 Potomac Economics, 2024 State of the Market Report for the ERCOT Electricity Markets, at 80 n.48 (10.5 MMBtu per MWh, against 9.3 in the study)."
+    },
+    {
+     "page": 8,
+     "text": "For 2023 the IMM reported $224 to $257, against HGP' s $300 at the Houston hub."
+    },
+    {
+     "page": 8,
+     "text": "For 2022 it reported values below $200, against $208.13 The IMM also attributes much of the 2023 peaker net margin to the introduction of a new reserve product that June, and says the margin would otherwise have been well below 2022.14 HGP' s 2023 values should therefore be read as high, and 2023 should not be read as a normal scarcity year."
+    },
+    {
+     "page": 8,
+     "text": "West hub 12 Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (2025 SOM), at 97 and 103."
+    },
+    {
+     "page": 8,
+     "text": "The IMM's system value for 2025 is $52.59."
     }
    ]
   },

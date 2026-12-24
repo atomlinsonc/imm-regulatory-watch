@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23 12:07",
+ "fetched": "2026-12-24 11:54",
  "projects": {
   "34677": {
    "control": "34677",
@@ -8234,6 +8234,14 @@
      "type": "PRJ",
      "description": "2026 COST OF NEW ENTRY STUDY FOR THE ERCOT REGION",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58777&itemNumber=44"
+    },
+    {
+     "item": 45,
+     "date": "2026-12-23",
+     "party": "HGP INTELLIGENT ENERGY",
+     "type": "COM",
+     "description": "COMMENTS OF HGP INTELLIGENT ENERGY ON ERCOT’S 2026 COST OF NEW ENTRY STUDY",
+     "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58777&itemNumber=45"
     }
    ],
    "style": "Triennial Reliability Assessment for the ERCOT Region under §25.508"

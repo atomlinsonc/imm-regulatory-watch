@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23 12:08",
+ "fetched": "2026-12-24 11:55",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1344,6 +1344,28 @@
      "name": "1357NPRR-02 Impact Analysis 120126",
      "url": "https://www.ercot.com/files/docs/2026/12/01/1357NPRR-02-Impact-Analysis-120126.docx",
      "posted": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "NPRR1358",
+   "url": "https://www.ercot.com/mktrules/issues/NPRR1358",
+   "title": "400-Yard Rule Exemption",
+   "next_group": "PRS",
+   "next_step": "Language Consideration",
+   "status": "Pending",
+   "posted": "2026-12-23",
+   "sponsor": "WETT",
+   "urgent": "No",
+   "description": "This Nodal Protocol Revision Request (NPRR) allows a possible exemption from the interconnection points 400-yard rule in the case where a Large Load is collocating with an established generation facility and an additional interconnection is needed for redundancy of the Large Load.",
+   "actions": [],
+   "document_count": 1,
+   "imm_documents": [],
+   "latest_documents": [
+    {
+     "name": "1358NPRR-01 400 Yard Rule Exemption 122326",
+     "url": "https://www.ercot.com/files/docs/2026/12/23/1358NPRR-01-400-Yard-Rule-Exemption-122326.docx",
+     "posted": "2026-12-23"
     }
    ]
   }
