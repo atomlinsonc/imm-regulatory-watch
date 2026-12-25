@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-24 11:55",
+ "fetched": "2026-12-25 11:55",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "time": "9:30 AM",
    "name": "ERCOT observed holiday as defined by Protocol Section 2",
    "body": "ERCOT observed holiday as defined by Protocol Section 2",
    "location": "",
-   "url": "https://www.ercot.com/calendar/12242026-ERCOT-observed-holiday-as",
+   "url": "https://www.ercot.com/calendar/12252026-ERCOT-observed-holiday-as",
    "key": false
   },
   {
