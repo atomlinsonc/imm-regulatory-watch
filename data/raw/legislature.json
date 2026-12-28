@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-27 11:30",
+ "fetched": "2026-12-28 15:45",
  "feed_status": {
-  "House": "No committee meetings scheduled",
-  "Senate": "No committee meetings scheduled"
+  "House": "could not load: https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingshouse -> HTTP 000 curl: (7) Failed to connect to capitol.texas.gov port 443 after 208 ms: Could not connect to server",
+  "Senate": "could not load: https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingssenate -> HTTP 000 curl: (28) Connection timed out after 90002 milliseconds"
  },
  "hearings": [],
  "bills": [

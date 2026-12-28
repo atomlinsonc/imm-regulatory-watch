@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27 11:30",
+ "fetched": "2026-12-28 15:41",
  "source": "https://www.ercot.com/mktrules/issues/nprr",
  "nprrs": [
   {
@@ -1366,6 +1366,33 @@
      "name": "1358NPRR-01 400 Yard Rule Exemption 122326",
      "url": "https://www.ercot.com/files/docs/2026/12/23/1358NPRR-01-400-Yard-Rule-Exemption-122326.docx",
      "posted": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "NPRR1359",
+   "url": "https://www.ercot.com/mktrules/issues/NPRR1359",
+   "title": "Clawback of Payments Made to Decertified FFSS Resources",
+   "next_group": "PRS",
+   "next_step": "PRS for language consideration",
+   "status": "Pending",
+   "posted": "2026-12-28",
+   "sponsor": "ERCOT",
+   "urgent": "No",
+   "description": "This Nodal Protocol Revision Request (NPRR) revises Section 8.1.1.2.1.6 to establish a payment consequence for one specific kind of decertification. If ERCOT decertifies a primary or alternate Firm Fuel Supply Service Resource (FFSSR) for failing to maintain the Hourly Rolling Equivalent Availability Factor greater than or equal to 50%, as required under paragraph (18)(c), ERCOT will claw back all Firm Fuel Supply Service (FFSS) payments made for the 30-day period preceding the decertification. Currently, paragraph (18)(c) requires decertification for failing to maintain the availability factor. Paragraphs (9) through (15) provide for clawback and/or withholding of the FFSS Hourly Standby Fee for unavailability during a Watch and/or performance failures during a deployment and paragraph (20) stops payments only after decertification. However, none of these provisions addresses payments already made during the period preceding a decertification pursuant to paragraph (18)(c). Revised paragraph (20) now closes that gap for availability-based decertification only. The modified paragraph (19) clarifies that an alternate Generation Resource can replace the primary Generation Resource after a decertification only if the decertification is pursuant to paragraph (18)(a) or (b) and only if there was an alternate Generation Resource awarded through FFSS procurement.",
+   "actions": [],
+   "document_count": 2,
+   "imm_documents": [],
+   "latest_documents": [
+    {
+     "name": "1359NPRR-01 Clawback of Payments Made to Decertified FFSS Resources 122826",
+     "url": "https://www.ercot.com/files/docs/2026/12/28/1359NPRR-01-Clawback-of-Payments-Made-to-Decertified-FFSS-Resources-122826.docx",
+     "posted": "2026-12-28"
+    },
+    {
+     "name": "1359NPRR-02 Impact Analysis 122826",
+     "url": "https://www.ercot.com/files/docs/2026/12/28/1359NPRR-02-Impact-Analysis-122826.docx",
+     "posted": "2026-12-28"
     }
    ]
   }

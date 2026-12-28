@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27 11:30",
+ "fetched": "2026-12-28 15:41",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -45,6 +45,15 @@
    "body": "Demand Side Working Group",
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01112027-DSWG-Meeting-_-Webex",
+   "key": false
+  },
+  {
+   "date": "2027-01-11",
+   "time": "2:00 PM",
+   "name": "Future-Ready Identity and Access Management (IAM) Demo - Webex Only",
+   "body": "Demand Side Working Group",
+   "location": "Webex",
+   "url": "https://www.ercot.com/calendar/01112027-Future_Ready-Identity-and-Access",
    "key": false
   },
   {
