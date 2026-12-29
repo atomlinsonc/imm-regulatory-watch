@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-10-29 12:32",
-  "changes": [
-   "Agenda posted for the November 5 open meeting",
-   "2 new filings in watched projects: 59399 (2)"
-  ],
-  "sources_ok": 7,
-  "sources": 7
- },
- {
   "at": "2026-10-30 12:08",
   "changes": [
    "3 new filings in watched projects: 59399 (1), 58555 (1), 54445 (1)",
@@ -518,6 +509,12 @@
    "New ERCOT revision request: NPRR1359"
   ],
   "sources_ok": 6,
+  "sources": 7
+ },
+ {
+  "at": "2026-12-29 13:02",
+  "changes": [],
+  "sources_ok": 7,
   "sources": 7
  }
 ]
