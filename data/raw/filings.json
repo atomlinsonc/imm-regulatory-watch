@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29 13:01",
+ "fetched": "2026-12-30 17:17",
  "projects": {
   "34677": {
    "control": "34677",
@@ -1552,7 +1552,7 @@
      "item": 165,
      "date": "2026-10-29",
      "party": "PUC MARKET ANALYSIS",
-     "type": "MISC",
+     "type": "PL",
      "description": "Staff Memo and Proposed Order",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=165"
     },
@@ -7871,8 +7871,8 @@
     {
      "item": 38,
      "date": "2026-10-29",
-     "party": "MARKET ANALYSIS",
-     "type": "MISC",
+     "party": "PUC MARKET ANALYSIS",
+     "type": "PL",
      "description": "Staff Cover Memo summarizing Staff recommendations. Attachment A: Staff Recommended Findings and Next Steps Attachment B: ERCOT Final Study Report",
      "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=38"
     }

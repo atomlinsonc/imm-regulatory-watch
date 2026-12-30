@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-29 13:02",
- "since": "2026-09-30",
- "documents_scanned": 132,
+ "fetched": "2026-12-30 17:18",
+ "since": "2026-10-01",
+ "documents_scanned": 122,
  "mentions": [
   {
    "item": 165,
    "date": "2026-10-29",
    "party": "PUC MARKET ANALYSIS",
-   "type": "MISC",
+   "type": "PL",
    "description": "Staff Memo and Proposed Order",
    "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=54445&itemNumber=165",
    "control": "54445",
@@ -246,156 +246,10 @@
    ]
   },
   {
-   "item": 27,
-   "date": "2026-09-30",
-   "party": "Texas Solar+Storage Association and Advanced Power Alliance",
-   "type": "COM",
-   "description": "Joint Comments of the Texas Solar+Storage Association and the Advanced Power Alliance",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=27",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 2,
-   "pages": 16,
-   "snippets": [
-    {
-     "page": 4,
-     "text": "or example, the Independent Market Monitor (IMM) states in the 2025 State ofthe Market (SOM) report that although the total AS volumes procured have remained roughly the same in 2024 vs 2025, the total cost of AS has decreased from $491 million in 2024 to $207 million in 2025, a 58% reduction.5 This reduction is unrelated to cost allocation reforms and was ach"
-    },
-    {
-     "page": 9,
-     "text": "Even under the highly unrealistic scenario that the assumptions described by ERCOT in its simulation of Method C are true, it would encourage a parallel, opaque, bilateral shadow market for QSE trades with no ERCOT visibility, no price transparency, or market monitoring."
-    }
-   ]
-  },
-  {
-   "item": 30,
-   "date": "2026-09-30",
-   "party": "LOWER COLORADO RIVER AUTHORITY",
-   "type": "PRJ",
-   "description": "RESPONSE TO QUESTIONS",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=30",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 3,
-   "pages": 9,
-   "snippets": [
-    {
-     "page": 3,
-     "text": "A more thorough, ground-up cost causation approach, such as the one proposed by the Independent Market Monitor (IMM), would be preferable.4 lid."
-    },
-    {
-     "page": 3,
-     "text": "4 Potomac Economics, IMM Commentary on AS Cost Allocation Study at 1-3 (Sept."
-    },
-    {
-     "page": 9,
-     "text": "Method C is the most promising but should be paired with a ground-up cost causation analysis, such as the IMM's proposed approach before it moves forward."
-    }
-   ]
-  },
-  {
-   "item": 34,
-   "date": "2026-09-30",
-   "party": "OPUC",
-   "type": "COM",
-   "description": "OPUC’S RESPONSES TO STAFF’S REQUESTS FOR COMMENTS",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=34",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 3,
-   "pages": 18,
-   "snippets": [
-    {
-     "page": 12,
-     "text": "16 August 27,2025 TAC Meeting, Agenda Item 15 : Summer 2026 Operational and Market Review, Potomac Economics Comments on 2026 AS Methodology at 8, https://www.ercot.com/files/docs/2026/09/07/15-Summer- 2026-Operational-and-Market-R-eview.pdf (Aug."
-    },
-    {
-     "page": 12,
-     "text": "(2025 IMM AS Comments)."
-    },
-    {
-     "page": 13,
-     "text": "17 2025 IMM AS Comments at 1."
-    }
-   ]
-  },
-  {
-   "item": 35,
-   "date": "2026-09-30",
-   "party": "ENVIRONMENTAL DEFENSE FUND INC",
-   "type": "COM",
-   "description": "EDF Response to Questions",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=35",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 5,
-   "pages": 13,
-   "snippets": [
-    {
-     "page": 5,
-     "text": "Method B o Viewed by the IMM as the (Daily, All most administratively Hours) workable of the three alternatives.6 o Keeps daily settlement and builds on the familiar RUC capacity-short construct."
-    },
-    {
-     "page": 5,
-     "text": "58555, ERCOT Ancillary and Reliability Services Cost Allocation Study Pursuant to PURA §39.1593, IMM Comments on AS Cost Allocation Study P-58555 (Sept."
-    },
-    {
-     "page": 10,
-     "text": "he IMM's earlier work is a useful starting point."
-    },
-    {
-     "page": 10,
-     "text": "In the 2025 AS Study, the IMM found that ECRS and Non-Spin quantities could likely be cut significantly (roughly 52% and 35%, respectively) while still meeting reliability targets, and recommended moving to more dynamic, probabilistic procurement."
-    },
-    {
-     "page": 11,
-     "text": "Likewise, both Staff and IMM have consistently supported keeping DRRS focused on operational reliability needs while addressing broader resource adequacy questions through the reliability standard assessment process."
-    }
-   ]
-  },
-  {
-   "item": 36,
-   "date": "2026-09-30",
-   "party": "TIEC",
-   "type": "COM",
-   "description": "TEXAS INDUSTRIAL ENERGY CONSUMERS’ COMMENTS",
-   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=36",
-   "control": "58555",
-   "style": "ERCOT ANCILLARY AND RELIABILITY SERVICES COST ALLOCATION STUDY PURSUANT TO PURA §39.1593",
-   "mention_count": 10,
-   "pages": 10,
-   "snippets": [
-    {
-     "page": 2,
-     "text": "The Independent Market Monitor (IMM) and consumer representatives have consistently opposed ERCOT's ancillary service methodology, which is based on conservative operations that systematically overstate the system' s ancillary service needs, 1 ERCOT , Report on Ancillary and Reliability Services Cost Allocation Study at 1 ( Aug ."
-    },
-    {
-     "page": 3,
-     "text": "RESPONSES TO STAFF'S QUESTIONS Ouestions on Alternative Cost Allocation Methods 1) What are the pros and cons of each method? 2 See Potomac Economics , IMM Commentary on Good Cause Exception for the 2026 AS Methodology , all , ( Aug ."
-    },
-    {
-     "page": 3,
-     "text": "3 potomac Economics , - LWW - Commentary on the 2027 Ancillary Services Methodology , ERCOT Technical Advisory Committee at 1 (Aug."
-    },
-    {
-     "page": 5,
-     "text": "The IMM previously estimated that ERCOT' s 2026 Methodology would procure approximately two gigawatts of ancillary services without reducing the probability of loss of load and that ERCOT's procurement targets were 140% greater than what objective parameters would have produced."
-    },
-    {
-     "page": 5,
-     "text": "7 Actual system operations validated the IMM' s concerns when ERCOT failed to procure 3,700 MW per hour of ECRS and Non-Spin that its model called for between January and August 2026."
-    },
-    {
-     "page": 5,
-     "text": "Revisiting ERCOT's \"conservative operations\" posture in its Ancillary Service Methodology, consistent with comments filed by the IMM and consumers, would produce substantial savings and allow the market to function as intended."
-    }
-   ]
-  },
-  {
    "item": 38,
    "date": "2026-10-29",
-   "party": "MARKET ANALYSIS",
-   "type": "MISC",
+   "party": "PUC MARKET ANALYSIS",
+   "type": "PL",
    "description": "Staff Cover Memo summarizing Staff recommendations. Attachment A: Staff Recommended Findings and Next Steps Attachment B: ERCOT Final Study Report",
    "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58555&itemNumber=38",
    "control": "58555",

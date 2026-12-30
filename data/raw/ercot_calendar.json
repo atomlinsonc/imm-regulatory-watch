@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29 13:02",
+ "fetched": "2026-12-30 17:18",
  "source": "https://www.ercot.com/calendar",
  "events": [
   {
@@ -181,6 +181,15 @@
    "location": "Webex",
    "url": "https://www.ercot.com/calendar/01212027-OWG-Meeting-_-Webex",
    "key": false
+  },
+  {
+   "date": "2027-01-29",
+   "time": "9:30 AM",
+   "name": "PUCT Meeting",
+   "body": "The Public Utility Commission of Texas",
+   "location": "Public Utility Commission of Texas: William B. Travis Building (Austin, TX) and Webex",
+   "url": "https://www.ercot.com/calendar/01292027-PUCT-Meeting",
+   "key": true
   }
  ]
 }
